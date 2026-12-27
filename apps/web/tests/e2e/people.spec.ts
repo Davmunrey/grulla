@@ -63,7 +63,8 @@ test("each scene loads its photo, keeps the sentence off it and never widens the
       return line.top >= photo.bottom || line.left >= photo.right || line.right <= photo.left;
     });
     expect(apart, `${path} at ${width}`).toBe(true);
-    expect(await scene.locator(".people-line").evaluate((el) => el.getBoundingClientRect().width), `${path} at ${width}`).toBeGreaterThan(280);
+    // Room for a few words on each line, in the letter's own size: the column never shrinks as the window grows.
+    expect(await scene.locator(".people-line").evaluate((el) => el.getBoundingClientRect().width / parseFloat(getComputedStyle(el).fontSize)), `${path} at ${width}`).toBeGreaterThan(8);
     expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), `${path} at ${width}`).toBeLessThanOrEqual(0);
   }
 });
