@@ -1,0 +1,24 @@
+id: ctl.quality_management
+title_es: "Calidad de productos y servicios"
+title_en: "Quality of products and services"
+description_es: |-
+  1. Define cada proceso con su dueño, lo que recibe, lo que entrega y cómo se mide. Fija objetivos de calidad.
+  2. Aclara con el cliente qué pide antes de comprometerte; planifica el diseño, la producción o el servicio y los puntos de comprobación.
+  3. Comprueba el resultado antes de entregarlo, conserva quién lo autorizó y aparta lo que no cumple.
+  4. Recoge la satisfacción y las quejas, analiza los datos y decide mejoras.
+  Evidencia: mapa de procesos, pedidos revisados, registros de comprobación y entrega, resultados fallidos, quejas y satisfacción de clientes.
+  Verificación: elige una entrega reciente y sigue su rastro desde el pedido hasta la opinión del cliente.
+  Límite: revisión documental candidata; contrasta cada requisito con su fuente oficial.
+description_en: |-
+  1. Define each process with its owner, what it takes in, what it delivers and how it is measured. Set quality objectives.
+  2. Settle with the customer what they want before you commit; plan the design, the production or the service and the points at which it is checked.
+  3. Check the result before delivering it, keep who authorized it and set aside what falls short.
+  4. Collect satisfaction and complaints, analyze the data and decide on improvements.
+  Evidence: process map, reviewed orders, check and delivery records, failed results, complaints and customer satisfaction.
+  Verification: pick a recent delivery and follow its trail from the order to the customer's opinion.
+  Limit: candidate documentary review; check every requirement against its official source.
+manual: true
+prowler_checks: []
+atesta_checks: []
+remediation_refs:
+- https://www.iso.org/standard/9001

@@ -102,6 +102,8 @@ test("a supplier answers a questionnaire without an account, and a person evalua
   await page.getByRole("button", { name: "Add a follow-up Question 2" }).click();
   await page.getByLabel("What is missing").fill("Cifrado en reposo");
   await page.getByRole("button", { name: "Save" }).click();
+  // Saved: its form closes and moves the page up. A press on the button below that starts before is lost (#889).
+  await expect(page.getByLabel("What is missing")).toHaveCount(0);
   await expect(page.getByLabel("Reason")).toHaveValue("Lo vimos funcionando."); // adding it keeps the correction
   await page.getByLabel("Outcome").selectOption("with_measures");
   await page.getByLabel("What happens if this supplier fails").fill("Sin correo.");

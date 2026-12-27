@@ -20,6 +20,8 @@ body:
         - iso27018_2025
         - iso27701_2025
         - iso42001_2023
+        - iso22301_2019
+        - iso9001_2026
         - uk_cyber_essentials
         - vda_isa_2027
         - common controls only

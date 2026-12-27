@@ -1,0 +1,106 @@
+id: iso22301_2019
+name: ISO 22301:2019
+version: 2019.draft1
+jurisdiction: international; voluntary
+source: https://www.iso.org/standard/75106.html
+license_notes: ISO standards are copyrighted. The pack stores identifiers only, with titles and guides
+  written by Grulla. No clause text or clause title is reproduced.
+status: draft
+attributes:
+  content_state: reference
+  assessment_enabled: false
+  summary_es: Los 46 apartados con exigencias de la norma de gestión de la continuidad del negocio, del
+    4 al 10, cada uno con una guía escrita por Grulla y las evidencias que conviene reunir. No contiene
+    el texto de la norma. Mapeos candidatos pendientes de revisión cualificada.
+  summary_en: The 46 clauses with demands of the business continuity management standard, from 4 to 10,
+    each with a guide written by Grulla and the evidence worth gathering. It does not contain the text
+    of the standard. Candidate mappings await qualified review.
+  scope_es: Enumera los servicios y las sedes que deben seguir funcionando y de qué dependen.
+  scope_en: List the services and sites that must keep running and what they depend on.
+  applicability_es: Sirve a cualquier organización. Si ya preparas ISO/IEC 27001, puedes llevar juntas
+    la política, la auditoría interna y la revisión de la dirección, pero cada una debe tratar también
+    la continuidad.
+  applicability_en: It suits any organization. If you already prepare ISO/IEC 27001, you can run the policy,
+    the internal audit and the management review together, but each of them must also deal with continuity.
+  limitations_es: Es la edición de 2019 con su modificación de 2024. ISO prepara una tercera edición,
+    y este borrador habrá que revisarlo cuando se publique. Faltan la revisión cualificada de guías y
+    mapeos y el texto de la norma, que debes consultar en una copia con licencia. El certificado solo
+    lo emite una entidad independiente.
+  limitations_en: This is the edition of 2019 with its amendment of 2024. ISO is preparing a third edition,
+    and this draft must be revised when it is published. Qualified review of guides and mappings is missing,
+    as is the text of the standard, which you must read in a licensed copy. Only an independent body issues
+    the certificate.
+  preparation_controls:
+  - ctl.security_governance
+  - ctl.risk_analysis
+  - ctl.continuity_restore
+  - ctl.asset_inventory
+  - ctl.people_awareness
+  - ctl.change_vulnerability_review
+  - ctl.incident_response
+  - ctl.information_handling
+  - ctl.supplier_cloud_review
+  - ctl.threat_monitoring
+  - ctl.capacity_resilience
+  - ctl.security_architecture
+  - ctl.infrastructure_backup
+  - ctl.secure_configuration
+  - ctl.internal_audit_review
+  source_refs:
+  - https://www.iso.org/standard/75106.html
+  verified_on: '2026-12-27'
+  groups_es:
+  - prefix: '4'
+    title: 4 · Contexto y alcance
+    title_en: 4 · Context and scope
+  - prefix: '4.2'
+    title: 4.2 · Partes y obligaciones
+    title_en: 4.2 · Parties and duties
+  - prefix: '4.3'
+    title: 4.3 · Alcance
+    title_en: 4.3 · Scope
+  - prefix: '5'
+    title: 5 · Dirección
+    title_en: 5 · Leadership
+  - prefix: '5.2'
+    title: 5.2 · Política
+    title_en: 5.2 · Policy
+  - prefix: '6'
+    title: 6 · Planificación
+    title_en: 6 · Planning
+  - prefix: '6.1'
+    title: 6.1 · Riesgos del sistema
+    title_en: 6.1 · Risks of the system
+  - prefix: '6.2'
+    title: 6.2 · Metas
+    title_en: 6.2 · Goals
+  - prefix: '7'
+    title: 7 · Medios y personas
+    title_en: 7 · Means and people
+  - prefix: '7.5'
+    title: 7.5 · Documentos
+    title_en: 7.5 · Documents
+  - prefix: '8'
+    title: 8 · Preparación y ensayo
+    title_en: 8 · Preparation and rehearsal
+  - prefix: '8.2'
+    title: 8.2 · Impactos y riesgos
+    title_en: 8.2 · Impacts and risks
+  - prefix: '8.3'
+    title: 8.3 · Soluciones
+    title_en: 8.3 · Solutions
+  - prefix: '8.4'
+    title: 8.4 · Planes y respuesta
+    title_en: 8.4 · Plans and response
+  - prefix: '9'
+    title: 9 · Seguimiento
+    title_en: 9 · Follow-up
+  - prefix: '9.2'
+    title: 9.2 · Auditoría interna
+    title_en: 9.2 · Internal audit
+  - prefix: '9.3'
+    title: 9.3 · Revisión de la dirección
+    title_en: 9.3 · Management review
+  - prefix: '10'
+    title: 10 · Mejora
+    title_en: 10 · Improvement

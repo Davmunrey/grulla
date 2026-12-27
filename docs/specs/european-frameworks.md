@@ -1,6 +1,6 @@
 # Spec: European frameworks
 
-- Issues: #819, and #879 for the second wave.
+- Issues: #819, #879 for the second wave and #887 for the third.
 - Builds on: `content-model-v2.md`, `reference-packs.md`, ADR-011, rules 9 and 10
 - Status: built, every pack a draft. The owner asked for it on 2026-12-25; that request replaces the
   "3+ customers asking" rule of `catalog/README.md` for these packs.
@@ -39,7 +39,19 @@ The licence of each source decided the wave (read on 2026-12-26):
 | Cyber Essentials | Open Government Licence v3.0 | In, with its text |
 | VDA ISA | CC BY-ND 4.0 with special terms | In, quoted unchanged |
 | C5 of the BSI | [Non-commercial use only](https://www.bsi.bund.de/EN/Service/Nutzungsbedingungen/nutzungsbedingungen_node.html); any other needs its consent | Out until the BSI consents |
-| CIS Controls, CSA Cloud Controls Matrix, ISO 9001 | Not read | Out |
+| CIS Controls, CSA Cloud Controls Matrix | Not read | Out |
+
+### Third wave (#887)
+
+| Pack | Content | Requirements |
+| --- | --- | --- |
+| `iso22301_2019` | Business continuity, edition of 2019 with its amendment of 2024, identifiers and Grulla's guides | 46 |
+| `iso9001_2026` | Quality, sixth edition of September 2026, identifiers and Grulla's guides | 57 |
+
+Both standards are copyrighted, so they follow `reference-packs.md`: a clause number, and a title and a guide of Grulla's
+own. ISO also states on its site that its content may not be used to prompt AI tools without its permission. The
+guides were not written from the text of the standards, and only clause numbers were taken from the public samples. Whoever
+reviews these packs with a licensed copy must not paste its text into an AI tool.
 
 ## Acceptance criteria
 
@@ -54,11 +66,17 @@ The licence of each source decided the wave (read on 2026-12-26):
 
 **Common controls**
 - [x] Two documentary controls are added because no existing guide covers their subject: `ai_governance` and
-  `product_conformity`.
+  `product_conformity`. The third wave adds `quality_management` for the same reason.
+- [x] In every ISO management standard the policy, the internal audit and the management review map to the same controls,
+  so their records sit in one place. In ISO 22301 and ISO 9001 every clause also keeps the control of its own subject, and
+  the pack says that each record must deal with that subject too (#887).
+- [x] Work on quality alone never answers a client's question about security, and work on continuity answers only the
+  questions on continuity (`client-questionnaires.md`, #887).
 
 **Guided start**
 - [x] Someone who sells software or connected devices is shown the Cyber Resilience Act; someone who offers or uses AI, the AI
-  Act. Whoever says a customer asked for one of the ISO standards or the NIST framework is shown it.
+  Act. Whoever says a customer asked for one of the ISO standards or the NIST framework is shown it. The question
+  asks about any certificate or report, because continuity and quality are not only security (#887).
 - [x] Each proposal names the official source, and none says that a law applies.
 
 **Text published only in English (#879)**
@@ -77,7 +95,7 @@ The licence of each source decided the wave (read on 2026-12-26):
 - The reporting time limits of the Cyber Resilience Act (Article 14) and the AI Act (Article 73) in the incident register:
   `incident-situations.md`.
 - Classifying a product or an AI system: a person decides, with the official text at hand.
-- CIS Controls, C5, the CSA Cloud Controls Matrix and ISO 9001: each has its own licence. They come on demand.
+- CIS Controls, C5 and the CSA Cloud Controls Matrix: each has its own licence. They come on demand.
 - The maturity level that a TISAX assessment asks for, and the questionnaire of the Cyber Essentials bodies.
 - A page for each new framework on the public site.
 

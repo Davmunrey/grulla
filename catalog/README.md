@@ -27,9 +27,9 @@ catalog/
     SOURCES.md              Provenance: captures, hashes, normalization and limits
 ```
 
-All twenty-four packs are drafts: ENS, NIS2 and its Implementing Regulation, GDPR, LOPDGDD, DORA with
+All twenty-six packs are drafts: ENS, NIS2 and its Implementing Regulation, GDPR, LOPDGDD, DORA with
 seven technical standards, the Cyber Resilience Act, the EU AI Act, NIST CSF 2.0, ISO/IEC 27001, 27017, 27018,
-27701 and 42001, SOC 2, Cyber Essentials and VDA ISA 2027 (TISAX). Others come on demand.
+27701 and 42001, ISO 22301, ISO 9001, SOC 2, Cyber Essentials and VDA ISA 2027 (TISAX). Others come on demand.
 
 ## Rules
 
@@ -55,7 +55,7 @@ See [the preparation inventory](PREPARATION.md) for the six planned frameworks.
 `iso27001_2022` (123 references) and `soc2` (61 criteria) are reference packs: identifiers with
 titles and guides written by Grulla, and candidate mappings. The text of both standards is
 copyrighted and never stored (`docs/specs/reference-packs.md`).
-`iso27017_2026`, `iso27018_2025`, `iso27701_2025` and `iso42001_2023` are reference packs too.
+`iso27017_2026`, `iso27018_2025`, `iso27701_2025`, `iso42001_2023`, `iso22301_2019` and `iso9001_2026` are reference packs too.
 `uk_cyber_essentials` and `vda_isa_2027` are published only in English: each requirement has its official
 English text beside Grulla's guide in both languages.
 `eu_cra`, `eu_ai_act` and `nist_csf_2` hold official text in Spanish and English

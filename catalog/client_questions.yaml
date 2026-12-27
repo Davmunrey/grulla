@@ -6,6 +6,7 @@
 #           word matches its plural; one ending in * matches any ending.
 # measures: beginnings of words in a measure's title that make it one of the topic's. Without
 #           them, every measure behind the controls is.
+# unless:   controls that place a measure in another subject: a quality policy is not a security one.
 # implied:  false when the measures cover more than the question, so having them does not answer it:
 #           an authentication measure can be met without a second factor. No value is proposed.
 reviewed_by: null
@@ -21,7 +22,7 @@ topics:
   title_es: Continuidad del servicio
   title_en: Service continuity
   controls: [ctl.continuity_restore]
-  measures: [continuidad, continuity, pruebas periodicas, crisis, interrupciones, disrupt, vuelva a tiempo, back in time]
+  measures: [continuidad, continuity, pruebas periodicas, crisis, interrupciones, disrupt, vuelva a tiempo, back in time, hora a hora, hour by hour, planes que se pueden seguir, plans that can be followed, ensayar hasta, rehearsing until]
   terms: [continuidad negocio, continuidad, plan* contingencia, contingencia, recuperacion desastre*, business continuity, continuity, disaster recovery, bcp, drp, rto, rpo]
 - id: mfa
   title_es: Autenticación multifactor
@@ -60,6 +61,7 @@ topics:
   title_es: Seguridad de los proveedores
   title_en: Supplier security
   controls: [ctl.supplier_cloud_review]
+  unless: [ctl.quality_management, ctl.continuity_restore]
   measures: [proveedor, suministro, contratacion, supplier, vendor, supply]
   terms: [seguridad proveedor*, proveedor*, subcontrat*, cadena suministro, subencargad*, tercero* proveedor*, security supplier*, security vendor*, supplier*, vendor*, subcontractor*, subprocessor*, sub processor*, supply chain, third party risk, vendor* risk management, supplier* risk management, vendor* risk, supplier* risk, riesgo* proveedor*]
 - id: training
@@ -84,12 +86,14 @@ topics:
   title_es: Política de seguridad
   title_en: Security policy
   controls: [ctl.security_governance]
+  unless: [ctl.quality_management, ctl.continuity_restore]
   measures: [politica, normativa, policy, policies]
   terms: [politica* seguridad informacion, politica* seguridad, normativa seguridad, information security polic*, security polic*]
 - id: risk
   title_es: Análisis de riesgos
   title_en: Risk assessment
   controls: [ctl.risk_analysis]
+  unless: [ctl.quality_management]
   measures: [riesgo, risk]
   terms: [analisis riesgo*, evaluacion* riesgo*, gestion riesgo*, tratamiento riesgo*, riesgo* residual*, risk assessment*, risk analys*, risk management, risk treatment, residual risk*]
 - id: vulnerabilities
@@ -151,6 +155,7 @@ topics:
   title_es: Gestión de cambios
   title_en: Change management
   controls: [ctl.change_vulnerability_review]
+  unless: [ctl.quality_management, ctl.continuity_restore]
   measures: [gestion de cambios, cambios con analisis, cambios autorizados, changes with, changes authorized]
   terms: [gestion cambio*, control cambio*, change management, change control]
 - id: privacy
@@ -176,6 +181,7 @@ topics:
   title_es: Auditorías internas
   title_en: Internal audits
   controls: [ctl.internal_audit_review]
+  unless: [ctl.quality_management, ctl.continuity_restore]
   measures: [auditorias internas, auditoria, mirada externa, comprobar, internal audit, outside look, checking that]
   terms: [auditoria* interna* seguridad, auditoria* interna*, auditoria* seguridad, auditoria* periodica*, internal security audit*, internal audit*, security audit*]
 vocabulary:

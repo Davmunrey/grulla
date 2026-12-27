@@ -208,9 +208,11 @@ def _topic(
     scans: list[tuple[str, date | None]] = []
     for key, framework in read.items():
         for code, detail in framework.records.measures.items():
-            controls = [c for c in detail.controls if c.key in topic.controls]
-            if not controls or not topic.has(detail.title_es, detail.title_en):
+            if not topic.behind([c.key for c in detail.controls]):
                 continue
+            if not topic.has(detail.title_es, detail.title_en):
+                continue
+            controls = [c for c in detail.controls if c.key in topic.controls]
             measures.append(_cited(key, framework, code, detail, today))
             reviews += [
                 (
