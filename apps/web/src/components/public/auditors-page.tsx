@@ -5,6 +5,7 @@ import { AssistantLauncher } from "@/components/assistant/launcher";
 import { BrandMark } from "@atesta/ui/brand-mark";
 import { DossierView } from "@/components/landing/moment-views";
 import { PageIndex } from "@/components/public/page-index";
+import { PeopleScene } from "@/components/public/people";
 
 const POINTS = ["p1", "p2", "p3"] as const;
 const CAN = ["c1", "c2", "c3"] as const;
@@ -32,6 +33,8 @@ export function AuditorsPage() {
           <p className="landing-step-body">{t(`how.${k}.body`)}</p>
         </li>)}</ul>
       </section>
+
+      <PeopleScene scene="audit" flip />
 
       <section id="permissions" className="page-band framework-split" aria-labelledby="permissions-title">
         <h2 id="permissions-title" className="landing-h2">{t("access.title")}</h2>

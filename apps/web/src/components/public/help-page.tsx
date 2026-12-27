@@ -4,6 +4,7 @@ import { useTranslations } from "next-intl";
 import { AssistantLauncher } from "@/components/assistant/launcher";
 import { BrandMark } from "@atesta/ui/brand-mark";
 import { PageIndex } from "@/components/public/page-index";
+import { PeopleScene } from "@/components/public/people";
 
 /** The topics are anchors the console links to: a renamed one breaks those links. */
 export const HELP_TOPICS = [
@@ -25,6 +26,8 @@ export function HelpPage() {
         </div>
         <PageIndex items={HELP_TOPICS.map(({ id }) => ({ id, label: t(`topics.${id}.title`) }))} />
       </section>
+
+      <PeopleScene scene="help" flip />
 
       {HELP_TOPICS.map(({ id, questions }) => <section key={id} id={id} className="page-band framework-split help-topic" aria-labelledby={`${id}-title`}>
         <h2 id={`${id}-title`} className="landing-h2">{t(`topics.${id}.title`)}</h2>

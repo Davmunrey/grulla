@@ -39,11 +39,11 @@ it("keeps the marketing copy within 1100 words, product views excluded", () => {
   expect(words(messages.landing)).toBeGreaterThan(300);
 });
 
-it("tells an audit rehearsal, then the frameworks, the registers, the readers and the doubts", () => {
+it("tells an audit rehearsal, then the team, the frameworks, the registers, the readers and the doubts", () => {
   landing();
   expect(screen.getAllByRole("heading", { level: 2 }).map((h) => h.textContent)).toEqual([
     "The auditor picks the sample. You do not.", "It asks what nobody had checked", "Every gap gets a name and a date",
-    "Repeat the sample and see what you have fixed", "Record it once and it counts in six frameworks", "A page for each framework",
+    "Repeat the sample and see what you have fixed", "Record it once and it counts in six frameworks", "Behind every requirement there is somebody", "A page for each framework",
     "Everything else, in the same place", "Why Grulla, depending on your role", "Before you write to us", "Bring your next audit and we will rehearse it with you",
   ]);
   expect([...document.querySelectorAll<HTMLElement>("[data-scene]")].map((el) => el.dataset.scene)).toEqual([...REHEARSAL_SCENES]);
@@ -182,7 +182,7 @@ it("closes by saying what happens after writing to us", () => {
 it("renders the English home completely", () => {
   landing();
   expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Walk into the audit knowing what you will be asked.");
-  expect(screen.getAllByRole("heading", { level: 2 })).toHaveLength(10);
+  expect(screen.getAllByRole("heading", { level: 2 })).toHaveLength(11);
   expect(document.querySelector('[data-scene="question"]')!.textContent).toContain("Periodic reviews of access permissions.");
 });
 

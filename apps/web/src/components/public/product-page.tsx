@@ -9,6 +9,7 @@ import { VIEWS } from "@/components/landing/breadth";
 import { AnswersCard } from "@/components/landing/rehearsal-story";
 import { ViewFrame } from "@/components/landing/view-frame";
 import { PageIndex } from "@/components/public/page-index";
+import { PeopleScene } from "@/components/public/people";
 import fixture from "@/content/landing-fixture.json";
 import { legalEntity } from "@/content/legal-entity";
 import type { HeroMeasure } from "@/lib/catalog/ens-story";
@@ -56,6 +57,8 @@ export function ProductPage({ measure }: { measure: HeroMeasure }) {
         </div>
         <PageIndex items={CHAPTERS.map((c) => ({ id: c.sections[0]!.id, label: t(`chapters.${c.key}`) }))} />
       </section>
+
+      <PeopleScene scene="product" />
 
       {SECTIONS.map(({ id, key, View, register }) => (
         <section key={id} id={id} className={`product-section${register ? " product-register" : ""}`} aria-labelledby={`${id}-title`}>

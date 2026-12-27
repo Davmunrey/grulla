@@ -249,7 +249,7 @@
       "title": "Before you write to us",
       "rehearsal": {
         "q": "Does the rehearsal tell me if I will pass?",
-        "a": "No. It tells you what an auditor would object to in your records and what you still cannot show. It gives no grade and predicts nothing. Nor does it read whether a document proves its point: that takes a person."
+        "a": "No. It tells you what an auditor would object to in your records and what you still cannot show. It gives no grade. Whether a document proves its point, a person decides."
       },
       "certify": {
         "q": "Does Grulla certify me?",
@@ -277,11 +277,11 @@
       },
       "cost": {
         "q": "What does it cost, and what happens after the trial?",
-        "a": "The price depends on how many frameworks you follow, and we give it to you in writing. The trial lasts 14 days with full access. If you do not subscribe afterwards, you can still read and export what is yours, but not add or change anything."
+        "a": "The price depends on how many frameworks you follow, and we give it in writing. The trial lasts 14 days with full access. If you do not subscribe, you can still read and export what is yours, but not add or change anything."
       },
       "today": {
         "q": "Can I use it today?",
-        "a": "It is not open to the public yet. Write to us and we will show it to you with sample data."
+        "a": "It is not open to the public yet. Write to us and we will show it with sample data."
       }
     },
     "breadth": {
@@ -330,7 +330,7 @@
       "company": {
         "who": "You run your company's compliance",
         "claim": "You know what comes next without opening five spreadsheets",
-        "body": "Each requirement has a status, an owner and its evidence. Grulla points you to the next one, and the rehearsal tells you which ones do not hold up."
+        "body": "Each requirement has a status, an owner and its evidence, and Grulla points you to the next one."
       },
       "consultancy": {
         "who": "You run it for your clients",
@@ -341,7 +341,7 @@
       "auditor": {
         "who": "You audit others",
         "claim": "You come in to read, with no folders sent by email",
-        "body": "Your access cannot change anyone's assessment and has an end date. You see the official text next to the organization's decision, date and evidence."
+        "body": "Your access cannot change anyone's assessment and has an end date. You see the official text next to each decision and its evidence."
       }
     },
     "rehearsal": {
@@ -370,7 +370,11 @@
         "note": "The mappings between frameworks are a draft, awaiting qualified review."
       }
     },
-    "frameworksLine": "ISO 27001, SOC 2, ENS, NIS2, DORA and GDPR."
+    "frameworksLine": "ISO 27001, SOC 2, ENS, NIS2, DORA and GDPR.",
+    "team": {
+      "title": "Behind every requirement there is somebody",
+      "body": "The people who run your systems answer the audit. Grulla tells each one what to show, and by when."
+    }
   },
   "errors": {
     "compliance": {
@@ -8557,5 +8561,55 @@
     "empty": "Nothing recorded yet.",
     "started": "In use. Open it to see what it holds.",
     "emptyAsked": "Nothing recorded yet. A framework you follow may ask for it."
+  },
+  "people": {
+    "product": {
+      "line": "Each person sees what is theirs to do, and by when.",
+      "alt": "A team listens to a colleague standing beside a board"
+    },
+    "ens": {
+      "line": "The people who prepare the tender also run the systems. They need to know what is missing today.",
+      "alt": "Three people talk around a small table by a window"
+    },
+    "security": {
+      "line": "Your systems stay in the hands of whoever looks after them.",
+      "alt": "A technician connects cables in a network cabinet"
+    },
+    "clients": {
+      "line": "Spend the meeting with your client on decisions, not on looking for files.",
+      "alt": "Two people talk at a standing desk"
+    },
+    "audit": {
+      "line": "The auditor and the organization look at the same evidence.",
+      "alt": "Several people go through printed documents at a table"
+    },
+    "rehearsal": {
+      "line": "Better to hear the hard question from a colleague first.",
+      "alt": "Two people face each other across a small table"
+    },
+    "frameworks": {
+      "line": "Somebody has asked you for one of them. Start there.",
+      "alt": "Two people look at a computer together"
+    },
+    "framework": {
+      "line": "The framework asks. People answer.",
+      "alt": "Several people take notes at a wooden table"
+    },
+    "help": {
+      "line": "Nobody is born knowing what op.acc.4 means.",
+      "alt": "Two people go through a notebook beside a laptop"
+    },
+    "team": {
+      "alt": "Four people at work around a shared desk, in front of a large window"
+    },
+    "company": {
+      "alt": "Two people at their screens, one of them with code on it"
+    },
+    "consultancy": {
+      "alt": "A person shows something to a colleague on a laptop"
+    },
+    "auditor": {
+      "alt": "A person standing looks at a colleague's screen"
+    }
   }
 }

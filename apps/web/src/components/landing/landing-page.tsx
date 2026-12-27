@@ -6,6 +6,7 @@ import { legalEntity } from "@/content/legal-entity";
 import type { HomeCatalog } from "@/lib/catalog/frameworks";
 import { CHECKS } from "@/components/public/site-map";
 import { Breadth } from "./breadth";
+import { TeamScene } from "./team-scene";
 import { RehearsalStory } from "./rehearsal-story";
 
 const QUESTIONS = ["rehearsal", "certify", "several", "decide", "connect", "excel", "review", "cost", "today"] as const;
@@ -18,11 +19,13 @@ const READERS = ["company", "consultancy", "auditor"] as const;
  */
 export function LandingPage({ catalog }: { catalog: HomeCatalog }) {
   const t = useTranslations("landing");
+  const people = useTranslations("people");
   const names = useTranslations("landing.view.map.names");
   const mail = `mailto:${legalEntity.email}?subject=${encodeURIComponent(t("mail.subject"))}`;
   return (
     <main id="content" tabIndex={-1} className="landing landing-story">
       <RehearsalStory catalog={catalog} mail={mail} />
+      <TeamScene />
 
       <section className="landing-band" id="frameworks" aria-labelledby="frameworks-list-title">
         <div className="landing-band-copy wide-head">
@@ -45,6 +48,8 @@ export function LandingPage({ catalog }: { catalog: HomeCatalog }) {
       <section className="landing-band landing-why" aria-labelledby="why-title">
         <h2 id="why-title" className="landing-h2">{t("why.title")}</h2>
         <ul>{READERS.map((key) => <li key={key}>
+          {/* eslint-disable-next-line @next/next/no-img-element -- a static export has no image server */}
+          <img className="why-photo" src={`/people/${key}.webp`} alt={people(`${key}.alt`)} width={960} height={720} loading="lazy" decoding="async" />
           <p className="why-who">{t(`why.${key}.who`)}</p>
           <div>
             <h3 className="why-claim">{t(`why.${key}.claim`)}</h3>

@@ -9,6 +9,7 @@ import { Story } from "@/components/landing/story";
 import { CATEGORIES, type CategoryIndex } from "@/components/landing/story-parts";
 import { SampleLabelled } from "@/components/landing/view-frame";
 import { CategoryQuestions } from "@/components/public/category-questions";
+import { PeopleScene } from "@/components/public/people";
 import { legalEntity } from "@/content/legal-entity";
 import type { EnsCatalog } from "@/lib/catalog/ens";
 import type { EnsStoryCatalog } from "@/lib/catalog/ens-story";
@@ -31,6 +32,8 @@ export function EnsPage({ catalog, story }: { catalog: EnsCatalog; story: EnsSto
   return (
     <main id="content" tabIndex={-1} className="landing landing-story ens-page">
       <Story catalog={story} category={category ?? 1} onCategory={setCategory} mail={mail} />
+
+      <PeopleScene scene="ens" flip />
 
       <section className="landing-band landing-cycle" aria-labelledby="cycle-title">
         <div className="landing-band-copy">

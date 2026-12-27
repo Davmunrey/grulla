@@ -7,6 +7,7 @@ import { FrameworkMappingTable } from "@/components/framework-mapping";
 import { PageTrail } from "@/components/public/page-trail";
 import { PageIndex } from "@/components/public/page-index";
 import { TrySection } from "@/components/public/rehearsal-try";
+import { PeopleScene } from "@/components/public/people";
 import { legalEntity } from "@/content/legal-entity";
 import type { FrameworkPageCatalog, Group, Item } from "@/lib/catalog/frameworks";
 
@@ -72,6 +73,8 @@ export function FrameworkPage({ catalog }: { catalog: FrameworkPageCatalog }) {
           <p className="landing-step-body">{page(`${k}.body`)}</p>
         </li>)}</ul>
       </section>
+
+      <PeopleScene scene="framework" />
 
       <section id="rehearsal" className="page-band framework-split" aria-labelledby="framework-rehearsal">
         <h2 id="framework-rehearsal" className="landing-h2">{t("rehearsal.title")}</h2>

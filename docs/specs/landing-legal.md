@@ -589,6 +589,25 @@ tells its part of the story:
       (`landing.spec.ts`). Only transform and opacity move. The still version is the same as before.
 - `/ens` shares the engine: its sheets also arrive from several sides and turn in the air. Its scenes stay as they were.
 
+Amendment A13: people at work on the public site (#890). Status: **built** at the owner's request (27/12/2026: "Algo mas
+humano?", then "Mas humana toda la web").
+
+A requirement is answered by somebody. The site shows those people, and never says that they are ours:
+
+- [x] **The team, on the home:** after the story, a photo of a technical team opens to the whole screen. Each open task of the sample
+      plan arrives from its own side and lands under the photo with who answers for it.
+- [x] **A photo for each reader** in "Why Grulla, depending on your role".
+- [x] **One scene on each subpage:** `/product`, `/ens` (after its story), `/security`, `/consultancies`, `/auditors`, `/audit-rehearsal`,
+      `/frameworks`, each framework's page and `/help`. One photo and one sentence about the people in that situation.
+- [x] **Honest:** the people are models. No text presents them as the Grulla team, customers or
+      partners, and there are no names or quotes. The photos carry no note (owner, 27/12/2026: "Quiero que quites el texto "Illustrative photo.""). A photo of whoever answers goes on `/contact` only when it is real.
+- [x] **Sober where it matters:** no photo on the legal pages, sign-in, status, the API and MCP reference or the self-checks.
+- [x] **Light:** WebP in two sizes, loaded late, with their place kept. The sentence sits beside the photo, never on it; on the home it sits
+      on a darkened part with nobody behind it.
+- [x] **Still version:** the movement follows the scroll with `view()` timelines and moves only transform, opacity and the photo's frame.
+      Without them, or with reduced motion, everything is in its final place.
+- [ ] Before the site is public: the release of each person shown is confirmed, or the photo is replaced (`THIRD_PARTY_NOTICES.md`).
+
 Legal pages (Spanish is the binding version)
 
 - [ ] Until the owner supplies the identity and a lawyer reviews the texts, both pages open with a

@@ -4,6 +4,7 @@ import { useTranslations } from "next-intl";
 import { AssistantLauncher } from "@/components/assistant/launcher";
 import { BrandMark } from "@atesta/ui/brand-mark";
 import { PageIndex } from "@/components/public/page-index";
+import { PeopleScene } from "@/components/public/people";
 import { SECURITY_EMAIL } from "@/content/legal-entity";
 
 /** Connectors to come (A3): names as text until each vendor's logo guidelines are read. */
@@ -66,6 +67,8 @@ export default function Seguridad() {
           <div><h3 className="sec-list-title">{t("data.never")}</h3><ul className="product-points sec-never-list">{NEVER.map((k) => <li key={k}>{t(`data.${k}`)}</li>)}</ul></div>
         </div>
       </section>
+
+      <PeopleScene scene="security" flip />
 
       <section id="rules" className="page-band" aria-labelledby="rules-title">
         <div className="page-band-copy">
