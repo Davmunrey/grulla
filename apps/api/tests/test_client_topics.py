@@ -29,6 +29,7 @@ from atesta_core.client_questions import Records, propose, read_question
 from atesta_core.workbook import lists
 from openpyxl import Workbook, load_workbook
 from openpyxl.worksheet.datavalidation import DataValidation
+from test_source_coverage import pack
 
 SAMPLE = Path(__file__).with_name("client_questions_sample.tsv")
 IMPLEMENTED = Records(states=("implemented",), has_policy=True)
@@ -46,7 +47,7 @@ def test_every_topic_names_controls_that_exist() -> None:
         for path in (catalog_dir() / "controls").glob("*.yaml")
     }
     for topic in client_topics().values():
-        assert set(topic.controls) <= known, topic.id
+        assert {*topic.controls, *topic.unless} <= known, topic.id
 
 
 @pytest.mark.parametrize(("topic", "may", "question"), sample())
@@ -65,6 +66,38 @@ def test_a_measure_belongs_to_a_topic_by_the_words_of_its_title() -> None:
     backups = client_topics()["backups"]
     assert backups.has("Copias de seguridad", None)
     assert not backups.has("Plan de continuidad", "Continuity plan")
+
+
+def _measures(topic: str, framework: str) -> set[str]:
+    """The measures of a pack that the topic reads, as client_records picks them."""
+    found = pack(framework)
+    controls: dict[str, set[str]] = {}
+    for m in found.mappings:
+        controls.setdefault(m.requirement_id, set()).add(m.control_id)
+    asked = client_topics()[topic]
+    return {
+        r.id
+        for r in found.requirements
+        if asked.behind(controls[r.id]) and asked.has(r.title_es, r.title_en)
+    }
+
+
+def test_quality_alone_answers_no_question_about_security() -> None:
+    assert {t: _measures(t, "iso9001_2026") for t in client_topics()} == {
+        t: set() for t in client_topics()
+    }
+
+
+def test_the_continuity_standard_answers_only_about_continuity() -> None:
+    found = {t: m for t in client_topics() if (m := _measures(t, "iso22301_2019"))}
+    # The impact analysis, the plans and the exercises, and not only the policy and the goals.
+    assert found == {"continuity": {"5.2.1", "6.2.1", "8.2.2", "8.4.4", "8.5"}}
+
+
+def test_a_security_framework_keeps_its_answers() -> None:
+    assert "5.2" in _measures("policy", "iso27001_2022")
+    assert "c2.art16" in _measures("risk", "dora")  # it speaks of continuity and of risk
+    assert "9.2.1" in _measures("audit", "iso27001_2022")
 
 
 @pytest.mark.parametrize(

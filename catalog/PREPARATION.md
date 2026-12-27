@@ -14,7 +14,7 @@ version and what it lacks; a test keeps its counts equal to the catalog.
 | DORA | 22 requirements, one per article (Art. 5-14, 16-19, 23-30), official Spanish and English; seven technical standards in their own packs (`docs/specs/dora-technical-standards.md`) | 66 (4) | 37 |
 | SOC 2 | Reference pack: 61 criterion identifiers with Grulla guides; no AICPA text | 133 (0) | 43 |
 
-No pack has assessments enabled for scoring. The 49 common controls, 26 documentary and 23 technical, are
+No pack has assessments enabled for scoring. The 61 common controls, 27 documentary and 34 technical, are
 shared, not multiplied by framework. A preparation reference is not a normative mapping. Each pack's
 scope, applicability, limitations and sources are in its `pack.yaml`, and the coverage of its source in
 `coverage.yaml`.

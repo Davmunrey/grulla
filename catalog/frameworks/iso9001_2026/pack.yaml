@@ -1,0 +1,103 @@
+id: iso9001_2026
+name: ISO 9001:2026
+version: 2026.draft1
+jurisdiction: international; voluntary
+source: https://www.iso.org/standard/9001
+license_notes: ISO standards are copyrighted. The pack stores identifiers only, with titles and guides
+  written by Grulla. No clause text or clause title is reproduced.
+status: draft
+attributes:
+  content_state: reference
+  assessment_enabled: false
+  summary_es: Los 57 apartados con exigencias de la norma de gestión de la calidad, del 4 al 10, cada
+    uno con una guía escrita por Grulla y las evidencias que conviene reunir. No contiene el texto de
+    la norma. Mapeos candidatos pendientes de revisión cualificada.
+  summary_en: The 57 clauses with demands of the quality management standard, from 4 to 10, each with
+    a guide written by Grulla and the evidence worth gathering. It does not contain the text of the standard.
+    Candidate mappings await qualified review.
+  scope_es: Enumera los productos y servicios que entregas a clientes y las sedes donde se hacen.
+  scope_en: List the products and services you deliver to customers and the sites where they are made.
+  applicability_es: Sirve a cualquier organización. Si no diseñas lo que vendes, puedes justificar que
+    el apartado 8.3 no se aplica. Si ya preparas ISO/IEC 27001, puedes llevar juntas la política, la auditoría
+    interna y la revisión de la dirección, pero cada una debe tratar también la calidad.
+  applicability_en: It suits any organization. If you do not design what you sell, you can justify that
+    clause 8.3 does not apply. If you already prepare ISO/IEC 27001, you can run the policy, the internal
+    audit and the management review together, but each of them must also deal with quality.
+  limitations_es: Es la sexta edición, publicada en septiembre de 2026. Si tu certificado es de la edición
+    de 2015, pregunta a tu entidad de certificación hasta cuándo vale. Faltan la revisión cualificada
+    de guías y mapeos y el texto de la norma, que debes consultar en una copia con licencia. El certificado
+    solo lo emite una entidad independiente.
+  limitations_en: This is the sixth edition, published in September 2026. If your certificate is for the
+    edition of 2015, ask your certification body until when it is valid. Qualified review of guides and
+    mappings is missing, as is the text of the standard, which you must read in a licensed copy. Only
+    an independent body issues the certificate.
+  preparation_controls:
+  - ctl.security_governance
+  - ctl.risk_analysis
+  - ctl.quality_management
+  - ctl.change_vulnerability_review
+  - ctl.people_awareness
+  - ctl.asset_inventory
+  - ctl.capacity_resilience
+  - ctl.physical_security
+  - ctl.information_handling
+  - ctl.incident_response
+  - ctl.supplier_cloud_review
+  - ctl.product_conformity
+  - ctl.secure_procurement
+  - ctl.internal_audit_review
+  source_refs:
+  - https://www.iso.org/standard/9001
+  verified_on: '2026-12-27'
+  groups_es:
+  - prefix: '4'
+    title: 4 · Contexto y alcance
+    title_en: 4 · Context and scope
+  - prefix: '5'
+    title: 5 · Dirección
+    title_en: 5 · Leadership
+  - prefix: '5.1'
+    title: 5.1 · Compromiso
+    title_en: 5.1 · Commitment
+  - prefix: '6'
+    title: 6 · Planificación
+    title_en: 6 · Planning
+  - prefix: '6.1'
+    title: 6.1 · Riesgos y oportunidades
+    title_en: 6.1 · Risks and opportunities
+  - prefix: '7'
+    title: 7 · Personas y comunicación
+    title_en: 7 · People and communication
+  - prefix: '7.1'
+    title: 7.1 · Medios
+    title_en: 7.1 · Means
+  - prefix: '7.5'
+    title: 7.5 · Documentos
+    title_en: 7.5 · Documents
+  - prefix: '8'
+    title: 8 · Trabajo y entrega
+    title_en: 8 · Work and delivery
+  - prefix: '8.2'
+    title: 8.2 · Lo que pide el cliente
+    title_en: 8.2 · What the customer asks for
+  - prefix: '8.3'
+    title: 8.3 · Diseño
+    title_en: 8.3 · Design
+  - prefix: '8.4'
+    title: 8.4 · Proveedores
+    title_en: 8.4 · Suppliers
+  - prefix: '8.5'
+    title: 8.5 · Producción y servicio
+    title_en: 8.5 · Making and serving
+  - prefix: '9.1'
+    title: 9.1 · Medidas y clientes
+    title_en: 9.1 · Measures and customers
+  - prefix: '9.2'
+    title: 9.2 · Auditoría interna
+    title_en: 9.2 · Internal audit
+  - prefix: '9.3'
+    title: 9.3 · Revisión de la dirección
+    title_en: 9.3 · Management review
+  - prefix: '10'
+    title: 10 · Mejora
+    title_en: 10 · Improvement

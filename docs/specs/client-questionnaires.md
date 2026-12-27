@@ -111,6 +111,8 @@ they sign or renew. Answering one means searching again for what Atesta already 
   `client_files.py` and `client_questionnaires.py`. Proposals are computed when read, never stored, so they follow the records.
 - Within a control, a topic can name the beginnings of the words its measures have in their title, in Spanish and English:
   "copias de seguridad" does not cite the continuity plan. A topic whose words no title has cites nothing.
+- A topic can also name controls in `unless`: a measure behind one of them is about another subject, and is not the topic's.
+  A quality policy does not answer whether there is a security policy (#887).
 - Tables `client_questionnaires` (updated: names, date, state), `client_questions` (updated: only the topic a person
   chose) and `client_answers` (append-only).
 - The topics are Atesta's own words, not reviewed by a qualified person, like the rest of the drafts.

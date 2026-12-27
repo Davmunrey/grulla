@@ -40,12 +40,27 @@ CLOUD_PRIVACY = [
     for g, last in {**CLOUD_PRIVACY_PER_GROUP, "A.12": 2}.items()
     for n in range(1, last + 1)
 ]
+# ISO 22301 numbers its improvement clauses the other way round and splits clause 8 by activity.
+CONTINUITY = [
+    *("4.1", "4.2.1", "4.2.2", "4.3.1", "4.3.2", "4.4", "5.1", "5.2.1", "5.2.2", "5.3"),
+    *("6.1.1", "6.1.2", "6.2.1", "6.2.2", "6.3", "7.1", "7.2", "7.3", "7.4"),
+    *("7.5.1", "7.5.2", "7.5.3", "8.1", "8.2.1", "8.2.2", "8.2.3"),
+    *(f"8.{part}.{n}" for part in (3, 4) for n in range(1, 6)),
+    *("8.5", "8.6", "9.1", "9.2.1", "9.2.2", "9.3.1", "9.3.2", "9.3.3", "10.1", "10.2"),
+]
+QUALITY_PER_GROUP = {"4": 4, "5.1": 2, "6.1": 3, "7.1": 6, "7.5": 3, "8.2": 4, "8.3": 6}
+QUALITY_PER_GROUP |= {"8.4": 3, "8.5": 6, "9.1": 3, "9.2": 2, "9.3": 3, "10": 2}
+QUALITY = [f"{g}.{n}" for g, last in QUALITY_PER_GROUP.items() for n in range(1, last + 1)] + [
+    *("5.2", "5.3", "6.2", "6.3", "7.2", "7.3", "7.4", "8.1", "8.6", "8.7"),
+]
 REFERENCE = [
     ("iso27001_2022", CLAUSES + ANNEX_A, 123),
     ("soc2", CRITERIA, 61),
     ("iso27701_2025", CLAUSES + PRIVACY, 108),
     ("iso42001_2023", AI_CLAUSES + AI, 70),
     ("iso27018_2025", CLOUD_PRIVACY, 25),
+    ("iso22301_2019", CONTINUITY, 46),
+    ("iso9001_2026", QUALITY, 57),
 ]
 
 
@@ -66,8 +81,8 @@ def test_a_reference_pack_lists_every_identifier_with_its_own_guide(
         assert "\n\nEvidence: " in (r.attributes.guidance_en or "")
     guides = catalog().used_controls(found)
     assert any(c.manual for c in guides)
-    # Nothing the scanner observes speaks about how an organization manages its AI.
-    assert any(not c.manual for c in guides) is (key != "iso42001_2023")
+    # Nothing the scanner observes speaks about how an organization manages its AI or its quality.
+    assert any(not c.manual for c in guides) is (key not in ("iso42001_2023", "iso9001_2026"))
     assert all(c.description_es and c.description_en and c.remediation_refs for c in guides)
 
 
@@ -89,7 +104,8 @@ def test_the_cloud_pack_says_which_controls_it_leaves_to_another() -> None:
 @pytest.mark.parametrize(
     "key",
     ["iso27001_2022", "soc2", "nis2_ir_2024_2690", "dora_rts_2024_1774"]
-    + ["iso27701_2025", "iso42001_2023", "iso27017_2026", "iso27018_2025"],
+    + ["iso27701_2025", "iso42001_2023", "iso27017_2026", "iso27018_2025"]
+    + ["iso22301_2019", "iso9001_2026"],
 )
 def test_every_reference_keeps_an_unreviewed_documentary_control(key: str) -> None:
     found = pack(key)
@@ -97,6 +113,18 @@ def test_every_reference_keeps_an_unreviewed_documentary_control(key: str) -> No
     assert all(m.reviewed_by is None for m in found.mappings)
     for r in found.requirements:
         assert _controls(found, r.id) & manual, r.id
+
+
+@pytest.mark.parametrize(
+    ("key", "policy"),
+    [("iso22301_2019", "5.2.1"), ("iso9001_2026", "5.2"), ("iso27001_2022", "5.2")],
+)
+def test_evidence_of_the_management_system_serves_every_iso_standard(key: str, policy: str) -> None:
+    """The policy, the internal audit and the management review are recorded once (#887)."""
+    found = pack(key)
+    assert "ctl.security_governance" in _controls(found, policy)
+    assert "ctl.internal_audit_review" in _controls(found, "9.2.1")
+    assert "ctl.internal_audit_review" in _controls(found, "9.3.1")
 
 
 def _controls(found: Pack, code: str) -> set[str]:

@@ -4,6 +4,7 @@ A topic names common controls and never a framework (rule 9): with another frame
 same topic reads its measures too.
 """
 
+from collections.abc import Collection
 from functools import cache
 from pathlib import Path
 from typing import Annotated, Self
@@ -26,8 +27,13 @@ class ClientTopic(Content):
     title_en: Text
     implied: bool = True
     controls: _Words
+    unless: tuple[Text, ...] = ()
     measures: tuple[Text, ...] = ()
     terms: _Words
+
+    def behind(self, controls: Collection[str]) -> bool:
+        """Whether a measure with these common controls can speak about the topic at all."""
+        return not set(self.controls).isdisjoint(controls) and set(self.unless).isdisjoint(controls)
 
     def has(self, *titles: str | None) -> bool:
         """Whether a measure with these titles, one per language, is one of the topic's."""

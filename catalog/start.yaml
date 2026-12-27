@@ -43,8 +43,8 @@ questions:
   - {id: yes_data, label_es: 'Sí', label_en: 'Yes'}
   - {id: no_data, label_es: 'No', label_en: 'No'}
 - id: asked_for
-  title_es: ¿Algún cliente os ha pedido un certificado o informe de seguridad?
-  title_en: Has a customer asked you for a security certificate or report?
+  title_es: ¿Algún cliente os ha pedido un certificado o un informe?
+  title_en: Has a customer asked you for a certificate or a report?
   help_es: Suele venir en un contrato, un pliego o un cuestionario de proveedor.
   help_en: It usually comes in a contract, a tender or a supplier questionnaire.
   several: true
@@ -55,6 +55,8 @@ questions:
   - {id: iso27701, label_es: ISO 27701 (privacidad), label_en: ISO 27701 (privacy)}
   - {id: iso_cloud, label_es: ISO 27017 o ISO 27018 (nube), label_en: ISO 27017 or ISO 27018 (cloud)}
   - {id: iso42001, label_es: ISO 42001 (inteligencia artificial), label_en: ISO 42001 (artificial intelligence)}
+  - {id: iso22301, label_es: ISO 22301 (continuidad), label_en: ISO 22301 (continuity)}
+  - {id: iso9001, label_es: ISO 9001 (calidad), label_en: ISO 9001 (quality)}
   - {id: nist_csf, label_es: Marco de Ciberseguridad del NIST, label_en: NIST Cybersecurity Framework}
   - {id: tisax, label_es: 'TISAX (automoción)', label_en: TISAX (car industry)}
   - {id: cyber_essentials, label_es: Cyber Essentials (Reino Unido), label_en: Cyber Essentials (United Kingdom)}
@@ -236,6 +238,22 @@ rules:
   source: https://www.iso.org/standard/42001
   locator_es: ISO, página oficial de la norma ISO/IEC 42001:2023
   locator_en: ISO, official page of the ISO/IEC 42001:2023 standard
+- question: asked_for
+  option: iso22301
+  framework: iso22301_2019
+  reason_es: Te lo ha pedido un cliente. Es una norma internacional voluntaria sobre gestión de la continuidad del negocio.
+  reason_en: A customer has asked you for it. It is a voluntary international standard on managing business continuity.
+  source: https://www.iso.org/standard/75106.html
+  locator_es: ISO, página oficial de la norma ISO 22301:2019
+  locator_en: ISO, official page of the ISO 22301:2019 standard
+- question: asked_for
+  option: iso9001
+  framework: iso9001_2026
+  reason_es: Te lo ha pedido un cliente. Es una norma internacional voluntaria sobre gestión de la calidad.
+  reason_en: A customer has asked you for it. It is a voluntary international standard on managing quality.
+  source: https://www.iso.org/standard/9001
+  locator_es: ISO, página oficial de la norma ISO 9001:2026
+  locator_en: ISO, official page of the ISO 9001:2026 standard
 - question: asked_for
   option: nist_csf
   framework: nist_csf_2

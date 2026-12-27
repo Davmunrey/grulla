@@ -227,7 +227,9 @@ Restore drills come with the first applied environment.
     [27017](../catalog/frameworks/iso27017_2026/SOURCES.md),
     [27018](../catalog/frameworks/iso27018_2025/SOURCES.md),
     [27701](../catalog/frameworks/iso27701_2025/SOURCES.md),
-    [42001](../catalog/frameworks/iso42001_2023/SOURCES.md) and
+    [42001](../catalog/frameworks/iso42001_2023/SOURCES.md),
+    [ISO 22301](../catalog/frameworks/iso22301_2019/SOURCES.md),
+    [ISO 9001](../catalog/frameworks/iso9001_2026/SOURCES.md) and
     [SOC 2](../catalog/frameworks/soc2/SOURCES.md): identifiers only
   - [Cyber Essentials](../catalog/frameworks/uk_cyber_essentials/SOURCES.md) and
     [VDA ISA 2027](../catalog/frameworks/vda_isa_2027/SOURCES.md): official text in English

@@ -32,6 +32,8 @@ def test_the_copy_points_and_never_rules_on_the_law() -> None:
         ("asked_for", "iso27701", ["iso27701_2025"]),
         ("asked_for", "iso_cloud", ["iso27017_2026", "iso27018_2025"]),
         ("asked_for", "iso42001", ["iso42001_2023"]),
+        ("asked_for", "iso22301", ["iso22301_2019"]),
+        ("asked_for", "iso9001", ["iso9001_2026"]),
         ("asked_for", "nist_csf", ["nist_csf_2"]),
         ("asked_for", "tisax", ["vda_isa_2027"]),
         ("asked_for", "cyber_essentials", ["uk_cyber_essentials"]),

@@ -1,0 +1,697 @@
+mappings:
+- requirement_id: '4.1'
+  control_id: ctl.security_governance
+  rationale: 'Candidate: the documentary guide "Security governance and documentation" covers the subject
+    of 4.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '4.1'
+  control_id: ctl.risk_analysis
+  rationale: 'Candidate: the documentary guide "Risk assessment and treatment" covers the subject of 4.1.
+    A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '4.1'
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    4.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 4.2.1
+  control_id: ctl.security_governance
+  rationale: 'Candidate: the documentary guide "Security governance and documentation" covers the subject
+    of 4.2.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 4.2.1
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    4.2.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 4.2.2
+  control_id: ctl.security_governance
+  rationale: 'Candidate: the documentary guide "Security governance and documentation" covers the subject
+    of 4.2.2. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 4.2.2
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    4.2.2. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 4.3.1
+  control_id: ctl.security_governance
+  rationale: 'Candidate: the documentary guide "Security governance and documentation" covers the subject
+    of 4.3.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 4.3.1
+  control_id: ctl.asset_inventory
+  rationale: 'Candidate: the documentary guide "Asset inventory and movement" covers the subject of 4.3.1.
+    A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 4.3.1
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    4.3.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 4.3.2
+  control_id: ctl.security_governance
+  rationale: 'Candidate: the documentary guide "Security governance and documentation" covers the subject
+    of 4.3.2. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 4.3.2
+  control_id: ctl.asset_inventory
+  rationale: 'Candidate: the documentary guide "Asset inventory and movement" covers the subject of 4.3.2.
+    A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 4.3.2
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    4.3.2. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '4.4'
+  control_id: ctl.security_governance
+  rationale: 'Candidate: the documentary guide "Security governance and documentation" covers the subject
+    of 4.4. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '4.4'
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    4.4. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '5.1'
+  control_id: ctl.security_governance
+  rationale: 'Candidate: the documentary guide "Security governance and documentation" covers the subject
+    of 5.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '5.1'
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    5.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 5.2.1
+  control_id: ctl.security_governance
+  rationale: 'Candidate: the documentary guide "Security governance and documentation" covers the subject
+    of 5.2.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 5.2.1
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    5.2.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 5.2.2
+  control_id: ctl.security_governance
+  rationale: 'Candidate: the documentary guide "Security governance and documentation" covers the subject
+    of 5.2.2. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 5.2.2
+  control_id: ctl.people_awareness
+  rationale: 'Candidate: the documentary guide "Roles, duties and training" covers the subject of 5.2.2.
+    A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 5.2.2
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    5.2.2. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '5.3'
+  control_id: ctl.security_governance
+  rationale: 'Candidate: the documentary guide "Security governance and documentation" covers the subject
+    of 5.3. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '5.3'
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    5.3. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 6.1.1
+  control_id: ctl.risk_analysis
+  rationale: 'Candidate: the documentary guide "Risk assessment and treatment" covers the subject of 6.1.1.
+    A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 6.1.1
+  control_id: ctl.security_governance
+  rationale: 'Candidate: the documentary guide "Security governance and documentation" covers the subject
+    of 6.1.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 6.1.1
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    6.1.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 6.1.2
+  control_id: ctl.risk_analysis
+  rationale: 'Candidate: the documentary guide "Risk assessment and treatment" covers the subject of 6.1.2.
+    A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 6.1.2
+  control_id: ctl.security_governance
+  rationale: 'Candidate: the documentary guide "Security governance and documentation" covers the subject
+    of 6.1.2. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 6.1.2
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    6.1.2. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 6.2.1
+  control_id: ctl.security_governance
+  rationale: 'Candidate: the documentary guide "Security governance and documentation" covers the subject
+    of 6.2.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 6.2.1
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    6.2.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 6.2.2
+  control_id: ctl.security_governance
+  rationale: 'Candidate: the documentary guide "Security governance and documentation" covers the subject
+    of 6.2.2. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 6.2.2
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    6.2.2. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '6.3'
+  control_id: ctl.security_governance
+  rationale: 'Candidate: the documentary guide "Security governance and documentation" covers the subject
+    of 6.3. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '6.3'
+  control_id: ctl.change_vulnerability_review
+  rationale: 'Candidate: the documentary guide "Updates, changes and secure development" covers the subject
+    of 6.3. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '6.3'
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    6.3. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '7.1'
+  control_id: ctl.security_governance
+  rationale: 'Candidate: the documentary guide "Security governance and documentation" covers the subject
+    of 7.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '7.1'
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    7.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '7.2'
+  control_id: ctl.people_awareness
+  rationale: 'Candidate: the documentary guide "Roles, duties and training" covers the subject of 7.2.
+    A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '7.2'
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    7.2. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '7.3'
+  control_id: ctl.people_awareness
+  rationale: 'Candidate: the documentary guide "Roles, duties and training" covers the subject of 7.3.
+    A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '7.3'
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    7.3. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '7.4'
+  control_id: ctl.security_governance
+  rationale: 'Candidate: the documentary guide "Security governance and documentation" covers the subject
+    of 7.4. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '7.4'
+  control_id: ctl.incident_response
+  rationale: 'Candidate: the documentary guide "Incident response and records" covers the subject of 7.4.
+    A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '7.4'
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    7.4. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 7.5.1
+  control_id: ctl.security_governance
+  rationale: 'Candidate: the documentary guide "Security governance and documentation" covers the subject
+    of 7.5.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 7.5.1
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    7.5.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 7.5.2
+  control_id: ctl.security_governance
+  rationale: 'Candidate: the documentary guide "Security governance and documentation" covers the subject
+    of 7.5.2. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 7.5.2
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    7.5.2. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 7.5.3
+  control_id: ctl.security_governance
+  rationale: 'Candidate: the documentary guide "Security governance and documentation" covers the subject
+    of 7.5.3. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 7.5.3
+  control_id: ctl.information_handling
+  rationale: 'Candidate: the documentary guide "Classification, personal data and publication" covers
+    the subject of 7.5.3. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 7.5.3
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    7.5.3. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '8.1'
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    8.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '8.1'
+  control_id: ctl.change_vulnerability_review
+  rationale: 'Candidate: the documentary guide "Updates, changes and secure development" covers the subject
+    of 8.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '8.1'
+  control_id: ctl.supplier_cloud_review
+  rationale: 'Candidate: the documentary guide "Suppliers, supply chain and cloud" covers the subject
+    of 8.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.2.1
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    8.2.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.2.1
+  control_id: ctl.risk_analysis
+  rationale: 'Candidate: the documentary guide "Risk assessment and treatment" covers the subject of 8.2.1.
+    A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.2.2
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    8.2.2. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.2.2
+  control_id: ctl.asset_inventory
+  rationale: 'Candidate: the documentary guide "Asset inventory and movement" covers the subject of 8.2.2.
+    A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.2.2
+  control_id: ctl.supplier_cloud_review
+  rationale: 'Candidate: the documentary guide "Suppliers, supply chain and cloud" covers the subject
+    of 8.2.2. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.2.3
+  control_id: ctl.risk_analysis
+  rationale: 'Candidate: the documentary guide "Risk assessment and treatment" covers the subject of 8.2.3.
+    A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.2.3
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    8.2.3. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.2.3
+  control_id: ctl.threat_monitoring
+  rationale: 'Candidate: the documentary guide "Service protection and threat monitoring" covers the subject
+    of 8.2.3. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.3.1
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    8.3.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.3.1
+  control_id: ctl.risk_analysis
+  rationale: 'Candidate: the documentary guide "Risk assessment and treatment" covers the subject of 8.3.1.
+    A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.3.2
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    8.3.2. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.3.2
+  control_id: ctl.capacity_resilience
+  rationale: 'Candidate: the documentary guide "Capacity and overload resilience" covers the subject of
+    8.3.2. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.3.2
+  control_id: ctl.security_architecture
+  rationale: 'Candidate: the documentary guide "Architecture, boundaries and network separation" covers
+    the subject of 8.3.2. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.3.3
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    8.3.3. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.3.3
+  control_id: ctl.risk_analysis
+  rationale: 'Candidate: the documentary guide "Risk assessment and treatment" covers the subject of 8.3.3.
+    A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.3.3
+  control_id: ctl.security_governance
+  rationale: 'Candidate: the documentary guide "Security governance and documentation" covers the subject
+    of 8.3.3. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.3.4
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    8.3.4. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.3.4
+  control_id: ctl.capacity_resilience
+  rationale: 'Candidate: the documentary guide "Capacity and overload resilience" covers the subject of
+    8.3.4. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.3.4
+  control_id: ctl.asset_inventory
+  rationale: 'Candidate: the documentary guide "Asset inventory and movement" covers the subject of 8.3.4.
+    A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.3.4
+  control_id: ctl.supplier_cloud_review
+  rationale: 'Candidate: the documentary guide "Suppliers, supply chain and cloud" covers the subject
+    of 8.3.4. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.3.5
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    8.3.5. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.3.5
+  control_id: ctl.infrastructure_backup
+  rationale: 'Candidate: the technical control "Backups of cloud servers" observes part of the subject
+    of 8.3.5. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.3.5
+  control_id: ctl.secure_configuration
+  rationale: 'Candidate: the documentary guide "Secure configuration and endpoint protection" covers the
+    subject of 8.3.5. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.4.1
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    8.4.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.4.1
+  control_id: ctl.incident_response
+  rationale: 'Candidate: the documentary guide "Incident response and records" covers the subject of 8.4.1.
+    A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.4.2
+  control_id: ctl.incident_response
+  rationale: 'Candidate: the documentary guide "Incident response and records" covers the subject of 8.4.2.
+    A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.4.2
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    8.4.2. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.4.2
+  control_id: ctl.people_awareness
+  rationale: 'Candidate: the documentary guide "Roles, duties and training" covers the subject of 8.4.2.
+    A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.4.3
+  control_id: ctl.incident_response
+  rationale: 'Candidate: the documentary guide "Incident response and records" covers the subject of 8.4.3.
+    A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.4.3
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    8.4.3. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.4.4
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    8.4.4. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.4.4
+  control_id: ctl.incident_response
+  rationale: 'Candidate: the documentary guide "Incident response and records" covers the subject of 8.4.4.
+    A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.4.5
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    8.4.5. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 8.4.5
+  control_id: ctl.infrastructure_backup
+  rationale: 'Candidate: the technical control "Backups of cloud servers" observes part of the subject
+    of 8.4.5. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '8.5'
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    8.5. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '8.5'
+  control_id: ctl.people_awareness
+  rationale: 'Candidate: the documentary guide "Roles, duties and training" covers the subject of 8.5.
+    A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '8.6'
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    8.6. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '8.6'
+  control_id: ctl.internal_audit_review
+  rationale: 'Candidate: the documentary guide "Internal audit, review and improvement" covers the subject
+    of 8.6. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '8.6'
+  control_id: ctl.supplier_cloud_review
+  rationale: 'Candidate: the documentary guide "Suppliers, supply chain and cloud" covers the subject
+    of 8.6. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '9.1'
+  control_id: ctl.security_governance
+  rationale: 'Candidate: the documentary guide "Security governance and documentation" covers the subject
+    of 9.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '9.1'
+  control_id: ctl.internal_audit_review
+  rationale: 'Candidate: the documentary guide "Internal audit, review and improvement" covers the subject
+    of 9.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '9.1'
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    9.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 9.2.1
+  control_id: ctl.internal_audit_review
+  rationale: 'Candidate: the documentary guide "Internal audit, review and improvement" covers the subject
+    of 9.2.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 9.2.1
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    9.2.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 9.2.2
+  control_id: ctl.internal_audit_review
+  rationale: 'Candidate: the documentary guide "Internal audit, review and improvement" covers the subject
+    of 9.2.2. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 9.2.2
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    9.2.2. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 9.3.1
+  control_id: ctl.internal_audit_review
+  rationale: 'Candidate: the documentary guide "Internal audit, review and improvement" covers the subject
+    of 9.3.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 9.3.1
+  control_id: ctl.security_governance
+  rationale: 'Candidate: the documentary guide "Security governance and documentation" covers the subject
+    of 9.3.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 9.3.1
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    9.3.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 9.3.2
+  control_id: ctl.internal_audit_review
+  rationale: 'Candidate: the documentary guide "Internal audit, review and improvement" covers the subject
+    of 9.3.2. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 9.3.2
+  control_id: ctl.security_governance
+  rationale: 'Candidate: the documentary guide "Security governance and documentation" covers the subject
+    of 9.3.2. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 9.3.2
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    9.3.2. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 9.3.3
+  control_id: ctl.internal_audit_review
+  rationale: 'Candidate: the documentary guide "Internal audit, review and improvement" covers the subject
+    of 9.3.3. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 9.3.3
+  control_id: ctl.security_governance
+  rationale: 'Candidate: the documentary guide "Security governance and documentation" covers the subject
+    of 9.3.3. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: 9.3.3
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    9.3.3. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '10.1'
+  control_id: ctl.internal_audit_review
+  rationale: 'Candidate: the documentary guide "Internal audit, review and improvement" covers the subject
+    of 10.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '10.1'
+  control_id: ctl.incident_response
+  rationale: 'Candidate: the documentary guide "Incident response and records" covers the subject of 10.1.
+    A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '10.1'
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    10.1. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '10.2'
+  control_id: ctl.internal_audit_review
+  rationale: 'Candidate: the documentary guide "Internal audit, review and improvement" covers the subject
+    of 10.2. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null
+- requirement_id: '10.2'
+  control_id: ctl.continuity_restore
+  rationale: 'Candidate: the documentary guide "Continuity and backup recovery" covers the subject of
+    10.2. A qualified reviewer must check it against the source text and the scope.'
+  source: https://www.iso.org/standard/75106.html
+  reviewed_by: null

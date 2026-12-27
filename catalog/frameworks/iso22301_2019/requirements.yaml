@@ -1,0 +1,774 @@
+# Identifiers of the standard with titles and guides written by Grulla (reference-packs spec).
+# This is not the text of the standard, which is copyrighted and never stored here.
+requirements:
+- id: '4.1'
+  title_es: Qué puede parar tu negocio desde dentro o desde fuera
+  title_en: What could stop your business, from inside or outside
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Anota qué factores internos y externos condicionan tu capacidad de seguir trabajando:
+      dependencias, ubicaciones, mercado, leyes. Decide y deja escrito si el cambio climático es uno de
+      ellos.
+
+
+      Evidencia: análisis de contexto con fecha y la conclusión sobre el clima.'
+    guidance_en: 'Note which internal and external factors shape your ability to keep working: dependencies,
+      locations, market, law. Decide, and write down, whether climate change is one of them.
+
+
+      Evidence: dated context analysis and the conclusion on climate.'
+    section: '4.1'
+- id: 4.2.1
+  title_es: Quién sufre si te paras y qué espera de ti
+  title_en: Who suffers if you stop, and what they expect
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Enumera a clientes, empleados, autoridades y proveedores, y qué necesita cada uno cuando
+      fallas. Mira también si alguno te pide algo sobre el clima.
+
+
+      Evidencia: registro de partes con sus necesidades y la decisión tomada.'
+    guidance_en: 'List customers, staff, authorities and suppliers, and what each one needs when you fail.
+      See too whether any of them asks something of you about climate.
+
+
+      Evidence: register of parties with their needs and the decision made.'
+    section: 4.2.1
+- id: 4.2.2
+  title_es: Leyes y contratos que te obligan a seguir en pie
+  title_en: Laws and contracts that oblige you to stay up
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Reúne las obligaciones de continuidad que te afectan, por ley, por sector o por contrato,
+      y revísalas cuando cambien.
+
+
+      Evidencia: registro de obligaciones con responsable y última revisión.'
+    guidance_en: 'Gather the continuity duties that bind you, by law, by sector or by contract, and go
+      back to them when they change.
+
+
+      Evidence: register of duties with an owner and last review.'
+    section: 4.2.2
+- id: 4.3.1
+  title_es: Dónde empieza y dónde acaba el SGCN
+  title_en: Where the BCMS starts and stops
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Traza el límite a partir del contexto, de las obligaciones y de lo que haces. Escríbelo
+      para que un cliente lo entienda.
+
+
+      Evidencia: alcance aprobado y con versión.'
+    guidance_en: 'Draw the line from the context, the duties and what you do. Write it so that a customer
+      understands it.
+
+
+      Evidence: approved, versioned scope.'
+    section: 4.3.1
+- id: 4.3.2
+  title_es: Qué servicios y sedes entran, y qué se queda fuera
+  title_en: Which services and sites are in, and what is left out
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Nombra los servicios, sedes y equipos incluidos. Lo que excluyas necesita un motivo
+      y no puede dejar cojo un servicio que sí está dentro.
+
+
+      Evidencia: lista de servicios y sedes, con exclusiones razonadas.'
+    guidance_en: 'Name the services, sites and teams included. Whatever you exclude needs a reason, and
+      must not cripple a service that is in.
+
+
+      Evidence: list of services and sites, with reasoned exclusions.'
+    section: 4.3.2
+- id: '4.4'
+  title_es: El SGCN en marcha todo el año
+  title_en: The BCMS running all year round
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Describe los procesos del SGCN, cómo se conectan y quién responde de cada uno. Si ya
+      tienes un sistema de seguridad, comparte con él lo que sea común.
+
+
+      Evidencia: mapa de procesos con responsables y registros de su funcionamiento.'
+    guidance_en: 'Describe the processes of the BCMS, how they connect and who answers for each. If you
+      already have a security system, share with it what is common.
+
+
+      Evidence: process map with owners and records of the processes in operation.'
+    section: '4.4'
+- id: '5.1'
+  title_es: La dirección se implica y se nota
+  title_en: Management is involved, and it shows
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'La dirección fija objetivos, pone medios y pide resultados sobre la continuidad del
+      negocio. Puede delegar tareas, no la responsabilidad.
+
+
+      Evidencia: actas con decisiones y recursos aprobados.'
+    guidance_en: 'Management sets objectives, provides means and asks for results on business continuity.
+      It can delegate tasks, not accountability.
+
+
+      Evidence: minutes with decisions and approved resources.'
+    section: '5.1'
+- id: 5.2.1
+  title_es: Una política de continuidad firmada
+  title_en: A signed continuity policy
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Escribe en pocas líneas qué protegéis, con qué objetivos y el compromiso de cumplir
+      y mejorar. La firma la dirección.
+
+
+      Evidencia: política firmada, con versión y fecha.'
+    guidance_en: 'Write in a few lines what you protect, with which objectives, and the commitment to
+      comply and improve. Management signs it.
+
+
+      Evidence: signed policy with version and date.'
+    section: 5.2.1
+- id: 5.2.2
+  title_es: Que la política llegue a quien tiene que llegar
+  title_en: Getting the policy to those who need it
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Publícala donde la plantilla la encuentre y dásela a clientes o autoridades cuando proceda.
+
+
+      Evidencia: difusión interna, acuses de lectura y entregas a terceros.'
+    guidance_en: 'Publish it where staff will find it, and give it to customers or authorities when appropriate.
+
+
+      Evidence: internal distribution, acknowledgments and copies handed to others.'
+    section: 5.2.2
+- id: '5.3'
+  title_es: Quién responde de cada parte del SGCN
+  title_en: Who answers for each part of the BCMS
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Nombra a quien vigila que el SGCN cumple la norma y a quien informa a la dirección.
+      En una pyme puede ser la misma persona.
+
+
+      Evidencia: nombramientos aceptados y matriz de responsabilidades.'
+    guidance_en: 'Name who watches that the BCMS meets the standard and who reports to management. In
+      a small company it can be the same person.
+
+
+      Evidence: accepted appointments and responsibility matrix.'
+    section: '5.3'
+- id: 6.1.1
+  title_es: Qué amenaza al propio SGCN y qué lo puede reforzar
+  title_en: What threatens the BCMS itself, and what could strengthen it
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Piensa en el sistema de gestión, no en las catástrofes: falta de tiempo, un plan que
+      nadie prueba, un responsable que se va. Las interrupciones se estudian en el 8.2.
+
+
+      Evidencia: lista de riesgos y oportunidades del sistema.'
+    guidance_en: 'Think of the management system, not of disasters: no time, a plan nobody tests, an owner
+      who leaves. Disruptions are studied in 8.2.
+
+
+      Evidence: list of risks and opportunities of the system.'
+    section: 6.1.1
+- id: 6.1.2
+  title_es: Actuar sobre lo que amenaza al SGCN y ver si funcionó
+  title_en: Acting on what threatens the BCMS and seeing if it worked
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Asigna una acción, un responsable y una fecha a cada riesgo u oportunidad, y mira el
+      resultado después.
+
+
+      Evidencia: acciones con estado y comprobación del efecto.'
+    guidance_en: 'Give each risk or opportunity an action, an owner and a date, and look at the result
+      afterwards.
+
+
+      Evidence: actions with status and a check of their effect.'
+    section: 6.1.2
+- id: 6.2.1
+  title_es: Metas de continuidad que se puedan comprobar
+  title_en: Continuity goals that can be checked
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Fija pocas metas, coherentes con la política. Por ejemplo: recuperar el servicio principal
+      en cuatro horas en cada prueba.
+
+
+      Evidencia: metas aprobadas con su medida.'
+    guidance_en: 'Set a few goals that match the policy. For example: recover the main service within
+      four hours in every test.
+
+
+      Evidence: approved goals with their measure.'
+    section: 6.2.1
+- id: 6.2.2
+  title_es: Quién consigue cada meta, cuándo y con qué
+  title_en: Who reaches each goal, when and with what
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Pon a cada meta un responsable, un plazo, los medios y la forma de saber si se ha cumplido.
+
+
+      Evidencia: plan por meta y su seguimiento.'
+    guidance_en: 'Give each goal an owner, a deadline, the means and a way to know whether it was met.
+
+
+      Evidence: plan per goal and its follow-up.'
+    section: 6.2.2
+- id: '6.3'
+  title_es: Cambiar el SGCN con un plan
+  title_en: Changing the BCMS to a plan
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Cuando cambie el sistema de gestión, decide antes qué se hará, quién y con qué efectos.
+
+
+      Evidencia: registro de cambios con análisis previo y aprobación.'
+    guidance_en: 'When the management system changes, decide beforehand what will be done, by whom and
+      with what effects.
+
+
+      Evidence: log of changes with prior analysis and approval.'
+    section: '6.3'
+- id: '7.1'
+  title_es: Medios suficientes para sostener el SGCN
+  title_en: Enough means to keep the BCMS going
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Calcula cuánta gente, tiempo y dinero cuesta mantenerlo, y asegúralo.
+
+
+      Evidencia: presupuesto aprobado y dedicación asignada.'
+    guidance_en: 'Work out how many people, how much time and money it takes, and secure it.
+
+
+      Evidence: approved budget and assigned time.'
+    section: '7.1'
+- id: '7.2'
+  title_es: Saber demostrable de quien hace el trabajo
+  title_en: Provable knowledge of those doing the work
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Define qué debe saber cada puesto sobre la continuidad del negocio, compáralo con lo
+      que sabe la persona y cubre la diferencia.
+
+
+      Evidencia: perfiles, formación recibida y comprobación de su eficacia.'
+    guidance_en: 'Define what each role must know about business continuity, compare it with what the
+      person knows, and close the gap.
+
+
+      Evidence: role profiles, training received and a check that it worked.'
+    section: '7.2'
+- id: '7.3'
+  title_es: Cada persona sabe qué le toca y por qué
+  title_en: Everyone knows their part and why
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Quien trabaja para ti conoce la política, cómo contribuye y qué pasa si no la sigue.
+      El auditor lo comprobará preguntando.
+
+
+      Evidencia: campañas, acuses de lectura y resultados de cuestionarios.'
+    guidance_en: 'Anyone working for you knows the policy, how they contribute and what happens if they
+      do not follow it. The auditor will check by asking.
+
+
+      Evidence: campaigns, acknowledgments and quiz results.'
+    section: '7.3'
+- id: '7.4'
+  title_es: Qué se cuenta, a quién y por qué canal
+  title_en: What is told, to whom and through which channel
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Decide de antemano qué se comunica sobre la continuidad del negocio, dentro y fuera,
+      y quién lo hace.
+
+
+      Evidencia: plan de comunicación y ejemplos recientes.'
+    guidance_en: 'Decide in advance what is communicated about business continuity, inside and outside,
+      and who does it.
+
+
+      Evidence: communication plan and recent examples.'
+    section: '7.4'
+- id: 7.5.1
+  title_es: Los documentos que el SGCN necesita
+  title_en: The documents the BCMS needs
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Reúne los que pide la norma y los que te hacen falta para trabajar. Mejor pocas páginas
+      al día que un manual que nadie lee.
+
+
+      Evidencia: índice de documentos y registros del SGCN.'
+    guidance_en: 'Gather those the standard demands and those you need to work. Fewer, current pages beat
+      a manual nobody reads.
+
+
+      Evidence: index of documents and records of the BCMS.'
+    section: 7.5.1
+- id: 7.5.2
+  title_es: Documentos con autor, versión y visto bueno
+  title_en: Documents with an author, a version and a sign-off
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Cada documento lleva título, fecha y versión, y lo aprueba alguien con autoridad antes
+      de usarse.
+
+
+      Evidencia: documentos con historial de versiones y aprobación.'
+    guidance_en: 'Each document carries a title, date and version, and someone with authority approves
+      it before use.
+
+
+      Evidence: documents with version history and approval.'
+    section: 7.5.2
+- id: 7.5.3
+  title_es: La versión buena, a mano y protegida
+  title_en: The right version, at hand and protected
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'La versión vigente está donde se usa y las antiguas no se confunden con ella. Controla
+      quién lee, quién edita y cuánto se conserva.
+
+
+      Evidencia: permisos del repositorio, plazos de conservación y retirada de versiones.'
+    guidance_en: 'The current version is where people use it and old ones are not mistaken for it. Control
+      who reads, who edits and how long it is kept.
+
+
+      Evidence: repository permissions, retention periods and withdrawal of versions.'
+    section: 7.5.3
+- id: '8.1'
+  title_es: Llevar los planes a la práctica y controlar lo externalizado
+  title_en: Putting plans into practice and controlling what is outsourced
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Haz lo que habías previsto, guarda prueba de ello y vigila los cambios. Lo que un proveedor
+      hace por ti sigue siendo asunto tuyo.
+
+
+      Evidencia: registros de ejecución, cambios revisados y control de proveedores.'
+    guidance_en: 'Do what you had planned, keep proof of it and watch the changes. What a supplier does
+      for you is still your concern.
+
+
+      Evidence: execution records, reviewed changes and supplier control.'
+    section: '8.1'
+- id: 8.2.1
+  title_es: Un método para estudiar impactos y amenazas, y cuándo repetirlo
+  title_en: A method to study impacts and threats, and when to repeat it
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Escribe cómo haces los dos estudios, el de impacto y el de riesgos, en qué orden y cada
+      cuánto. Repítelos si cambia algo importante en la empresa.
+
+
+      Evidencia: procedimiento y calendario de estudios.'
+    guidance_en: 'Write down how you do both studies, of impact and of risk, in which order and how often.
+      Repeat them if something important changes in the company.
+
+
+      Evidence: procedure and calendar of studies.'
+    section: 8.2.1
+- id: 8.2.2
+  title_es: Qué pasa hora a hora si se para cada actividad
+  title_en: What happens hour by hour if each activity stops
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Mira cada actividad y calcula cómo crece el daño con el tiempo. De ahí salen el máximo
+      que aguantas, el plazo para volver y de qué dependes.
+
+
+      Evidencia: análisis de impacto con plazos de recuperación, prioridades y dependencias.'
+    guidance_en: 'Look at each activity and work out how the damage grows over time. That gives the longest
+      you can bear, the time to be back and what you depend on.
+
+
+      Evidence: impact analysis with recovery times, priorities and dependencies.'
+    section: 8.2.2
+- id: 8.2.3
+  title_es: Qué puede interrumpir lo prioritario
+  title_en: What could interrupt what comes first
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Busca qué puede parar las actividades prioritarias y lo que necesitan: un ciberataque,
+      un proveedor caído, un local inaccesible. Decide cuáles hay que tratar.
+
+
+      Evidencia: valoración de riesgos de interrupción con fecha y decisión.'
+    guidance_en: 'Look for what could stop the priority activities and what they need: a cyberattack,
+      a supplier that is down, premises nobody can enter. Decide which must be treated.
+
+
+      Evidence: dated assessment of disruption risks and the decision.'
+    section: 8.2.3
+- id: 8.3.1
+  title_es: De los estudios salen las soluciones
+  title_en: Solutions come out of the studies
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Elige cómo seguir trabajando a partir de los impactos y riesgos hallados, no de lo que
+      ya tenías comprado.
+
+
+      Evidencia: documento que une cada solución con su análisis.'
+    guidance_en: 'Choose how to keep working from the impacts and risks you found, not from what you had
+      already bought.
+
+
+      Evidence: document that links each solution to its analysis.'
+    section: 8.3.1
+- id: 8.3.2
+  title_es: Alternativas para antes, durante y después del golpe
+  title_en: Options for before, during and after the blow
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Reúne opciones para proteger lo prioritario, acortar la parada y reducir el daño: copias,
+      otra sede, trabajo a distancia, un segundo proveedor.
+
+
+      Evidencia: opciones valoradas por actividad.'
+    guidance_en: 'Gather options to protect what comes first, shorten the stoppage and reduce the damage:
+      backups, another site, remote work, a second supplier.
+
+
+      Evidence: options assessed per activity.'
+    section: 8.3.2
+- id: 8.3.3
+  title_es: Escoger la opción que llega a tiempo a un coste asumible
+  title_en: Choosing the option that arrives in time at a cost you can bear
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Descarta las que no cumplen el plazo de recuperación y compara el resto por coste y
+      riesgo que dejan.
+
+
+      Evidencia: decisión aprobada con plazos, coste y riesgo aceptado.'
+    guidance_en: 'Rule out those that miss the recovery time and compare the rest by cost and by the risk
+      they leave.
+
+
+      Evidence: approved decision with times, cost and accepted risk.'
+    section: 8.3.3
+- id: 8.3.4
+  title_es: Gente, locales, datos y proveedores que harán falta
+  title_en: People, premises, data and suppliers you will need
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Calcula lo que exige cada solución: personas, información, equipos, locales, transporte,
+      dinero y terceros.
+
+
+      Evidencia: tabla de recursos por solución.'
+    guidance_en: 'Work out what each solution takes: people, information, equipment, premises, transport,
+      money and third parties.
+
+
+      Evidence: resource table per solution.'
+    section: 8.3.4
+- id: 8.3.5
+  title_es: Soluciones montadas y listas para usarse
+  title_en: Solutions in place and ready to use
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Pon en marcha lo elegido y mantenlo a punto. Una copia que nunca se ha restaurado no
+      cuenta.
+
+
+      Evidencia: soluciones instaladas, copias en marcha y restauraciones de prueba.'
+    guidance_en: 'Set up what you chose and keep it ready. A backup that was never restored does not count.
+
+
+      Evidence: solutions installed, backups running and test restores.'
+    section: 8.3.5
+- id: 8.4.1
+  title_es: Procedimientos claros para el peor día
+  title_en: Clear procedures for the worst day
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Escribe pasos concretos que sirvan aunque la amenaza no sea la prevista, y di quién
+      puede activarlos.
+
+
+      Evidencia: procedimientos aprobados y criterios de activación.'
+    guidance_en: 'Write concrete steps that work even when the threat is not the expected one, and say
+      who can trigger them.
+
+
+      Evidence: approved procedures and activation criteria.'
+    section: 8.4.1
+- id: 8.4.2
+  title_es: El equipo que toma el mando
+  title_en: The team that takes charge
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Nombra uno o varios equipos con titular y suplente, y di qué decide cada uno y cuándo
+      se reúne.
+
+
+      Evidencia: equipos con funciones, suplentes y datos de contacto.'
+    guidance_en: 'Name one or more teams, each with a lead and a deputy, and say what each decides and
+      when it meets.
+
+
+      Evidence: teams with roles, deputies and contact details.'
+    section: 8.4.2
+- id: 8.4.3
+  title_es: Avisar a tiempo dentro y fuera
+  title_en: Warning people in time, inside and out
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Prepara a quién avisas, por qué medio y quién habla. Prevé un canal que funcione si
+      el correo también ha caído y anota lo que ocurre.
+
+
+      Evidencia: lista de avisos, canal alternativo, mensajes preparados y prueba del canal.'
+    guidance_en: 'Prepare whom you warn, by which means and who speaks. Have a channel that works if email
+      is down too, and keep a log of what happens.
+
+
+      Evidence: call list, alternative channel, prepared messages and a test of the channel.'
+    section: 8.4.3
+- id: 8.4.4
+  title_es: Planes que se pueden seguir con prisa
+  title_en: Plans that can be followed in a hurry
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Cada plan dice para qué sirve, quién lo activa, qué se hace, con qué medios y cómo se
+      cierra. Guarda una copia accesible sin red.
+
+
+      Evidencia: planes vigentes, con versión y copia fuera de línea.'
+    guidance_en: 'Each plan says what it is for, who triggers it, what is done, with which means and how
+      it ends. Keep a copy that can be reached offline.
+
+
+      Evidence: current, versioned plans and an offline copy.'
+    section: 8.4.4
+- id: 8.4.5
+  title_es: Volver a la normalidad sin prisas ni atajos
+  title_en: Going back to normal without rush or shortcuts
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Define cómo dejas las medidas temporales y vuelves al trabajo habitual, con los datos
+      comprobados.
+
+
+      Evidencia: procedimiento de vuelta y registro de su uso o ensayo.'
+    guidance_en: 'Define how you leave the temporary measures and go back to usual work, with the data
+      checked.
+
+
+      Evidence: return procedure and record of its use or rehearsal.'
+    section: 8.4.5
+- id: '8.5'
+  title_es: Ensayar hasta que salga bien
+  title_en: Rehearsing until it goes right
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Programa ejercicios con escenarios creíbles, mide si cumples los plazos y corrige lo
+      que falle. Que participen también los suplentes.
+
+
+      Evidencia: calendario de ejercicios, informes y mejoras aplicadas.'
+    guidance_en: 'Schedule exercises with believable scenarios, measure whether you meet the times and
+      fix what fails. Let deputies take part too.
+
+
+      Evidence: calendar of exercises, reports and improvements made.'
+    section: '8.5'
+- id: '8.6'
+  title_es: Comprobar que planes y proveedores siguen valiendo
+  title_en: Checking that plans and suppliers are still good
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Revisa los estudios, los planes y la capacidad de tus proveedores a intervalos fijados,
+      y también tras un ejercicio, un incidente o un cambio.
+
+
+      Evidencia: revisiones con fecha, cambios hechos y pruebas pedidas a proveedores.'
+    guidance_en: 'Go over the studies, the plans and your suppliers'' capability at set intervals, and
+      also after an exercise, an incident or a change.
+
+
+      Evidence: dated reviews, changes made and proof requested from suppliers.'
+    section: '8.6'
+- id: '9.1'
+  title_es: Medir si el SGCN funciona
+  title_en: Measuring whether the BCMS works
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Elige qué mides, cómo, cada cuánto y quién lo analiza. Por ejemplo: tiempo de recuperación
+      en cada ejercicio o copias restauradas.
+
+
+      Evidencia: indicadores con historial y decisiones que provocaron.'
+    guidance_en: 'Choose what you measure, how, how often and who analyzes it. For example: recovery time
+      in each exercise or backups restored.
+
+
+      Evidence: indicators with history and the decisions they led to.'
+    section: '9.1'
+- id: 9.2.1
+  title_es: Auditarse por dentro de forma periódica
+  title_en: Auditing yourself at regular intervals
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Comprueba cada cierto tiempo que el SGCN cumple la norma y tus propias reglas, y que
+      se aplica de verdad.
+
+
+      Evidencia: informes de auditoría interna y muestras examinadas.'
+    guidance_en: 'Check at intervals that the BCMS meets the standard and your own rules, and that it
+      is really applied.
+
+
+      Evidence: internal audit reports and samples examined.'
+    section: 9.2.1
+- id: 9.2.2
+  title_es: Un calendario de auditorías con auditores imparciales
+  title_en: An audit calendar with impartial auditors
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Planifica qué se audita y cuándo según su importancia. Nadie audita su propio trabajo.
+
+
+      Evidencia: programa anual, criterios, independencia del auditor e informe entregado.'
+    guidance_en: 'Plan what is audited and when by its importance. Nobody audits their own work.
+
+
+      Evidence: annual programme, criteria, auditor independence and delivered report.'
+    section: 9.2.2
+- id: 9.3.1
+  title_es: La dirección se sienta a revisar el SGCN
+  title_en: Management sits down to review the BCMS
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'La dirección decide a intervalos fijados si el sistema sigue siendo adecuado y suficiente.
+      Una vez al año es lo habitual.
+
+
+      Evidencia: calendario y convocatoria con asistencia de la dirección.'
+    guidance_en: 'At set intervals management decides whether the system is still suitable and sufficient.
+      Once a year is common.
+
+
+      Evidence: calendar and invitation with management attendees.'
+    section: 9.3.1
+- id: 9.3.2
+  title_es: Lo que se lleva a la revisión
+  title_en: What is brought to the review
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Prepara los datos: acciones abiertas, cambios, indicadores, auditorías, incidentes,
+      opiniones de clientes, riesgos y mejoras posibles.
+
+
+      Evidencia: informe previo que cubra cada punto.'
+    guidance_en: 'Prepare the inputs: open actions, changes, indicators, audits, incidents, customer views,
+      risks and possible improvements.
+
+
+      Evidence: pre-read that covers each item.'
+    section: 9.3.2
+- id: 9.3.3
+  title_es: Lo que se decide en la revisión
+  title_en: What the review decides
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'La reunión acaba con decisiones sobre mejoras y cambios, cada una con responsable y
+      fecha.
+
+
+      Evidencia: acta firmada y seguimiento de lo acordado.'
+    guidance_en: 'The meeting ends with decisions on improvements and changes, each with an owner and
+      a date.
+
+
+      Evidence: signed minutes and follow-up of what was agreed.'
+    section: 9.3.3
+- id: '10.1'
+  title_es: Arreglar el fallo y lo que lo provocó
+  title_en: Fixing the failure and what caused it
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Cuando un ensayo, una auditoría o una parada real muestre un fallo, contén el problema,
+      busca la causa, actúa sobre ella y comprueba que no vuelve.
+
+
+      Evidencia: no conformidades con causa, acción y comprobación.'
+    guidance_en: 'When a rehearsal, an audit or a real stoppage shows a failure, contain the problem,
+      find the cause, act on it and check that it does not return.
+
+
+      Evidence: nonconformities with cause, action and check.'
+    section: '10.1'
+- id: '10.2'
+  title_es: Un SGCN algo mejor cada año
+  title_en: A BCMS that gets a little better each year
+  applies_to: []
+  source: https://www.iso.org/standard/75106.html
+  attributes:
+    guidance_es: 'Usa ejercicios, indicadores y revisiones para decidir qué mejorar. Lleva un único registro.
+
+
+      Evidencia: registro de mejoras con estado y efecto.'
+    guidance_en: 'Use exercises, indicators and reviews to decide what to improve. Keep a single log.
+
+
+      Evidence: improvement log with status and effect.'
+    section: '10.2'

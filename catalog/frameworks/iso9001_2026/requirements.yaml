@@ -1,0 +1,946 @@
+# Identifiers of the standard with titles and guides written by Grulla (reference-packs spec).
+# This is not the text of the standard, which is copyrighted and never stored here.
+requirements:
+- id: '4.1'
+  title_es: Qué rodea a tu empresa y afecta a lo que entregas
+  title_en: What surrounds your company and affects what you deliver
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Anota los factores internos y externos que ayudan o estorban a la calidad: mercado,
+      personal, tecnología, leyes. Decide y deja escrito si el cambio climático es uno de ellos.
+
+
+      Evidencia: análisis de contexto con fecha y la conclusión sobre el clima.'
+    guidance_en: 'Note the internal and external factors that help or hinder quality: market, staff, technology,
+      law. Decide, and write down, whether climate change is one of them.
+
+
+      Evidence: dated context analysis and the conclusion on climate.'
+    section: '4.1'
+- id: '4.2'
+  title_es: Quién opina sobre tu trabajo y qué pide
+  title_en: Who has a say in your work and what they ask for
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Enumera a clientes, usuarios, autoridades y proveedores, y decide qué peticiones asumes.
+      Mira si alguna trata del clima.
+
+
+      Evidencia: registro de partes con sus peticiones y la decisión tomada.'
+    guidance_en: 'List customers, users, authorities and suppliers, and decide which requests you take
+      on. See whether any of them is about climate.
+
+
+      Evidence: register of parties with their requests and the decision made.'
+    section: '4.2'
+- id: '4.3'
+  title_es: Qué productos, servicios y sedes cubre el SGC
+  title_en: Which products, services and sites the QMS covers
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Escribe qué entra. Si un apartado de la norma no se aplica a lo que haces, explica por
+      qué y confirma que no afecta a lo que recibe el cliente.
+
+
+      Evidencia: alcance aprobado, con los apartados no aplicables y su motivo.'
+    guidance_en: 'Write down what is in. If a clause of the standard does not apply to what you do, explain
+      why and confirm that it does not affect what the customer receives.
+
+
+      Evidence: approved scope, with the clauses that do not apply and why.'
+    section: '4.3'
+- id: '4.4'
+  title_es: Los procesos de la empresa, dibujados y con dueño
+  title_en: The company's processes, drawn and with an owner
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Describe cada proceso: qué recibe, qué entrega, quién responde, cómo se mide y con cuáles
+      se conecta.
+
+
+      Evidencia: mapa de procesos con dueños, medidas y registros.'
+    guidance_en: 'Describe each process: what it takes in, what it delivers, who answers for it, how it
+      is measured and which others it connects to.
+
+
+      Evidence: process map with owners, measures and records.'
+    section: '4.4'
+- id: 5.1.1
+  title_es: La dirección da ejemplo con la calidad y la ética
+  title_en: Management leads by example on quality and ethics
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'La dirección responde de los resultados, pone medios y muestra con hechos que la calidad
+      y la conducta honrada van antes que la prisa.
+
+
+      Evidencia: actas con decisiones, recursos aprobados y mensajes de la dirección.'
+    guidance_en: 'Management answers for the results, provides the means and shows by its acts that quality
+      and honest conduct come before haste.
+
+
+      Evidence: minutes with decisions, approved resources and messages from management.'
+    section: 5.1.1
+- id: 5.1.2
+  title_es: El cliente en la mesa de la dirección
+  title_en: The customer at the management table
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'La dirección conoce lo que piden los clientes, lo que puede fallarles y si están contentos,
+      y actúa.
+
+
+      Evidencia: asuntos de clientes tratados en dirección y acciones acordadas.'
+    guidance_en: 'Management knows what customers ask for, what could fail them and whether they are happy,
+      and it acts.
+
+
+      Evidence: customer matters dealt with by management and actions agreed.'
+    section: 5.1.2
+- id: '5.2'
+  title_es: Política de calidad propia y conocida
+  title_en: A quality policy of your own that people know
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Escribe pocas líneas que encajen con tu rumbo y tu contexto, con el compromiso de cumplir
+      y mejorar. Compártela dentro y con quien la necesite.
+
+
+      Evidencia: política firmada, con versión, y prueba de su difusión.'
+    guidance_en: 'Write a few lines that fit your direction and your context, with the commitment to comply
+      and improve. Share it inside and with whoever needs it.
+
+
+      Evidence: signed, versioned policy and proof that it was shared.'
+    section: '5.2'
+- id: '5.3'
+  title_es: Quién responde de cada parte del SGC
+  title_en: Who answers for each part of the QMS
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Nombra a quien vigila que el SGC cumple la norma y a quien informa a la dirección. En
+      una pyme puede ser la misma persona.
+
+
+      Evidencia: nombramientos aceptados y matriz de responsabilidades.'
+    guidance_en: 'Name who watches that the QMS meets the standard and who reports to management. In a
+      small company it can be the same person.
+
+
+      Evidence: accepted appointments and responsibility matrix.'
+    section: '5.3'
+- id: 6.1.1
+  title_es: Qué puede torcer o mejorar tus resultados
+  title_en: What could spoil or improve your results
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'A partir del contexto y de las partes, lista lo que puede impedir entregar bien y lo
+      que puede ayudarte.
+
+
+      Evidencia: registro de riesgos y oportunidades con su origen.'
+    guidance_en: 'Starting from the context and the parties, list what could keep you from delivering
+      well and what could help you.
+
+
+      Evidence: register of risks and opportunities with their origin.'
+    section: 6.1.1
+- id: 6.1.2
+  title_es: Tratar los riesgos según su importancia
+  title_en: Treating risks according to their weight
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Decide qué haces con cada riesgo, mételo en el proceso afectado y mira después si sirvió.
+
+
+      Evidencia: acciones por riesgo, con responsable, fecha y resultado.'
+    guidance_en: 'Decide what you do about each risk, build it into the process concerned and see afterwards
+      whether it worked.
+
+
+      Evidence: actions per risk, with owner, date and result.'
+    section: 6.1.2
+- id: 6.1.3
+  title_es: Aprovechar las oportunidades con el mismo orden
+  title_en: Taking opportunities in the same orderly way
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Elige las que valen la pena, asigna medios y comprueba qué trajeron. Llévalas aparte
+      de los riesgos.
+
+
+      Evidencia: oportunidades elegidas, acciones y resultado.'
+    guidance_en: 'Choose those worth it, assign means and check what they brought. Keep them apart from
+      the risks.
+
+
+      Evidence: opportunities chosen, actions and result.'
+    section: 6.1.3
+- id: '6.2'
+  title_es: Objetivos de calidad con cifra, dueño y fecha
+  title_en: Quality objectives with a figure, an owner and a date
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Fija pocos objetivos que importen al cliente, con medida, plazo, responsable y medios.
+
+
+      Evidencia: tabla de objetivos con meta y seguimiento.'
+    guidance_en: 'Set a few objectives that matter to the customer, each with a measure, deadline, owner
+      and means.
+
+
+      Evidence: table of objectives with target and follow-up.'
+    section: '6.2'
+- id: '6.3'
+  title_es: Cambiar el SGC con un plan
+  title_en: Changing the QMS to a plan
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Cuando cambie el sistema de gestión, decide antes qué se hará, quién y con qué efectos.
+
+
+      Evidencia: registro de cambios con análisis previo y aprobación.'
+    guidance_en: 'When the management system changes, decide beforehand what will be done, by whom and
+      with what effects.
+
+
+      Evidence: log of changes with prior analysis and approval.'
+    section: '6.3'
+- id: 7.1.1
+  title_es: Medios propios y ajenos para trabajar bien
+  title_en: Your own means and those of others to work well
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Compara lo que tienes con lo que necesitas y decide qué contratas fuera.
+
+
+      Evidencia: presupuesto y necesidades cubiertas o pendientes.'
+    guidance_en: 'Compare what you have with what you need and decide what you buy in.
+
+
+      Evidence: budget and needs met or pending.'
+    section: 7.1.1
+- id: 7.1.2
+  title_es: Las personas necesarias en cada proceso
+  title_en: The people each process needs
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Calcula cuánta gente hace falta en cada proceso y cubre bajas y picos.
+
+
+      Evidencia: plantilla por proceso y plan de sustituciones.'
+    guidance_en: 'Work out how many people each process needs and cover absences and peaks.
+
+
+      Evidence: staffing per process and cover plan.'
+    section: 7.1.2
+- id: 7.1.3
+  title_es: Locales, equipos y programas en condiciones
+  title_en: Premises, machines and software in good order
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Lista lo que necesitas para entregar y mantenlo: edificios, máquinas, sistemas, transporte.
+
+
+      Evidencia: inventario y registros de mantenimiento.'
+    guidance_en: 'List what you need in order to deliver and look after it: buildings, machines, systems,
+      transport.
+
+
+      Evidence: inventory and maintenance records.'
+    section: 7.1.3
+- id: 7.1.4
+  title_es: Un ambiente donde se puede trabajar bien
+  title_en: Surroundings in which people can work well
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Cuida lo físico, como luz, ruido o temperatura, y lo humano, como el trato y la carga
+      de trabajo, si influyen en el resultado.
+
+
+      Evidencia: condiciones definidas y comprobaciones.'
+    guidance_en: 'Look after the physical side, such as light, noise or temperature, and the human side,
+      such as treatment and workload, when they affect the result.
+
+
+      Evidence: conditions defined and checks made.'
+    section: 7.1.4
+- id: 7.1.5
+  title_es: Instrumentos de medida de los que te puedes fiar
+  title_en: Measuring tools you can trust
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Identifica con qué mides y compruébalo a intervalos. Si un aparato medía mal, revisa
+      lo que ya diste por bueno.
+
+
+      Evidencia: lista de instrumentos, calibraciones y revisiones de lo afectado.'
+    guidance_en: 'Identify what you measure with and check it at intervals. If a device was measuring
+      wrongly, go back over what you had already accepted.
+
+
+      Evidence: list of instruments, calibrations and reviews of what was affected.'
+    section: 7.1.5
+- id: 7.1.6
+  title_es: Que el saber no se vaya con quien se va
+  title_en: Keeping know-how when someone leaves
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Averigua qué conocimiento es imprescindible, escríbelo y compártelo. Mira qué te falta
+      antes de un cambio.
+
+
+      Evidencia: notas de traspaso, guías internas y lecciones aprendidas.'
+    guidance_en: 'Find out which knowledge you cannot do without, write it down and share it. See what
+      you lack before a change.
+
+
+      Evidence: handover notes, internal guides and lessons learned.'
+    section: 7.1.6
+- id: '7.2'
+  title_es: Saber demostrable de quien hace el trabajo
+  title_en: Provable knowledge of those doing the work
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Define qué debe saber cada puesto sobre la calidad, compáralo con lo que sabe la persona
+      y cubre la diferencia.
+
+
+      Evidencia: perfiles, formación recibida y comprobación de su eficacia.'
+    guidance_en: 'Define what each role must know about quality, compare it with what the person knows,
+      and close the gap.
+
+
+      Evidence: role profiles, training received and a check that it worked.'
+    section: '7.2'
+- id: '7.3'
+  title_es: Cada persona sabe qué le toca y por qué
+  title_en: Everyone knows their part and why
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Quien trabaja para ti conoce la política, cómo contribuye y qué pasa si no la sigue.
+      El auditor lo comprobará preguntando.
+
+
+      Evidencia: campañas, acuses de lectura y resultados de cuestionarios.'
+    guidance_en: 'Anyone working for you knows the policy, how they contribute and what happens if they
+      do not follow it. The auditor will check by asking.
+
+
+      Evidence: campaigns, acknowledgments and quiz results.'
+    section: '7.3'
+- id: '7.4'
+  title_es: Qué se cuenta, a quién y por qué canal
+  title_en: What is told, to whom and through which channel
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Decide de antemano qué se comunica sobre la calidad, dentro y fuera, y quién lo hace.
+
+
+      Evidencia: plan de comunicación y ejemplos recientes.'
+    guidance_en: 'Decide in advance what is communicated about quality, inside and outside, and who does
+      it.
+
+
+      Evidence: communication plan and recent examples.'
+    section: '7.4'
+- id: 7.5.1
+  title_es: Los documentos que el SGC necesita
+  title_en: The documents the QMS needs
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Reúne los que pide la norma y los que te hacen falta para trabajar. Mejor pocas páginas
+      al día que un manual que nadie lee.
+
+
+      Evidencia: índice de documentos y registros del SGC.'
+    guidance_en: 'Gather those the standard demands and those you need to work. Fewer, current pages beat
+      a manual nobody reads.
+
+
+      Evidence: index of documents and records of the QMS.'
+    section: 7.5.1
+- id: 7.5.2
+  title_es: Documentos con autor, versión y visto bueno
+  title_en: Documents with an author, a version and a sign-off
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Cada documento lleva título, fecha y versión, y lo aprueba alguien con autoridad antes
+      de usarse.
+
+
+      Evidencia: documentos con historial de versiones y aprobación.'
+    guidance_en: 'Each document carries a title, date and version, and someone with authority approves
+      it before use.
+
+
+      Evidence: documents with version history and approval.'
+    section: 7.5.2
+- id: 7.5.3
+  title_es: La versión buena, a mano y protegida
+  title_en: The right version, at hand and protected
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'La versión vigente está donde se usa y las antiguas no se confunden con ella. Controla
+      quién lee, quién edita y cuánto se conserva.
+
+
+      Evidencia: permisos del repositorio, plazos de conservación y retirada de versiones.'
+    guidance_en: 'The current version is where people use it and old ones are not mistaken for it. Control
+      who reads, who edits and how long it is kept.
+
+
+      Evidence: repository permissions, retention periods and withdrawal of versions.'
+    section: 7.5.3
+- id: '8.1'
+  title_es: Planificar la entrega de principio a fin
+  title_en: Planning delivery from start to finish
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Define qué se pide, cómo se hace, cuándo se da por bueno y qué registros quedan. Controla
+      los cambios y lo que hacen otros por ti.
+
+
+      Evidencia: planes de trabajo, criterios de aceptación y registros.'
+    guidance_en: 'Define what is asked for, how it is done, when it is accepted and which records remain.
+      Control the changes and what others do for you.
+
+
+      Evidence: work plans, acceptance criteria and records.'
+    section: '8.1'
+- id: 8.2.1
+  title_es: Hablar con el cliente antes, durante y después
+  title_en: Talking to the customer before, during and after
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Di quién informa, quién atiende pedidos y cambios, y cómo se recogen opiniones y quejas.
+
+
+      Evidencia: canales de atención y quejas con respuesta.'
+    guidance_en: 'Say who gives information, who handles orders and changes, and how opinions and complaints
+      are collected.
+
+
+      Evidence: contact channels and complaints with their reply.'
+    section: 8.2.1
+- id: 8.2.2
+  title_es: Saber exactamente qué vas a ofrecer
+  title_en: Knowing exactly what you will offer
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Reúne lo que pide el cliente, lo que exige la ley y lo que tú prometes. No anuncies
+      nada que no puedas cumplir.
+
+
+      Evidencia: ficha del producto o servicio con sus exigencias.'
+    guidance_en: 'Gather what the customer wants, what the law demands and what you promise. Advertise
+      nothing you cannot keep.
+
+
+      Evidence: product or service sheet with its demands.'
+    section: 8.2.2
+- id: 8.2.3
+  title_es: Mirar el pedido antes de decir que sí
+  title_en: Looking at the order before saying yes
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Antes de comprometerte, comprueba que puedes cumplir y aclara las diferencias con la
+      oferta. Si el pedido fue de palabra, confírmalo.
+
+
+      Evidencia: revisión del pedido u oferta con fecha y responsable.'
+    guidance_en: 'Before you commit, check that you can deliver and settle any difference from the offer.
+      If the order was spoken, confirm it.
+
+
+      Evidence: review of the order or offer, with date and owner.'
+    section: 8.2.3
+- id: 8.2.4
+  title_es: Si cambia el pedido, que se enteren todos
+  title_en: If the order changes, everyone finds out
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Actualiza los documentos y avisa a quienes trabajan en él.
+
+
+      Evidencia: pedido actualizado y aviso al equipo.'
+    guidance_en: 'Update the documents and tell those who work on it.
+
+
+      Evidence: updated order and notice to the team.'
+    section: 8.2.4
+- id: 8.3.1
+  title_es: Un proceso para diseñar lo que vendes
+  title_en: A process for designing what you sell
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Si creas productos o servicios, define cómo pasas de la idea a algo que se puede entregar.
+      Si no diseñas, justifícalo en el alcance.
+
+
+      Evidencia: proceso de diseño o justificación de que no se aplica.'
+    guidance_en: 'If you create products or services, define how you go from the idea to something that
+      can be delivered. If you design nothing, justify it in the scope.
+
+
+      Evidence: design process, or the reason why it does not apply.'
+    section: 8.3.1
+- id: 8.3.2
+  title_es: Etapas, plazos y responsables del diseño
+  title_en: Stages, dates and owners of the design work
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Reparte el diseño en etapas y di qué se revisa en cada una, quién participa y cuándo
+      interviene el cliente.
+
+
+      Evidencia: plan de diseño con etapas y responsables.'
+    guidance_en: 'Split the design work into stages and say what is reviewed in each, who takes part and
+      when the customer steps in.
+
+
+      Evidence: design plan with stages and owners.'
+    section: 8.3.2
+- id: 8.3.3
+  title_es: De qué parte cada diseño
+  title_en: What each design starts from
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Anota lo que debe hacer, la ley aplicable, lo aprendido en casos parecidos y qué pasa
+      si falla. Resuelve las contradicciones.
+
+
+      Evidencia: datos de partida completos y aprobados.'
+    guidance_en: 'Note what it must do, the law that applies, what similar cases taught you and what happens
+      if it fails. Settle the contradictions.
+
+
+      Evidence: complete, approved starting data.'
+    section: 8.3.3
+- id: 8.3.4
+  title_es: Revisar, probar y confirmar que sirve
+  title_en: Reviewing, testing and confirming that it works
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'En cada etapa mira si el diseño avanza bien, si cumple lo pedido y si sirve para el
+      uso real. Anota los problemas y qué se hizo.
+
+
+      Evidencia: actas de revisión, pruebas y su resultado.'
+    guidance_en: 'At each stage see whether the design is going well, meets what was asked and suits its
+      real use. Note the problems and what was done.
+
+
+      Evidence: review minutes, tests and their result.'
+    section: 8.3.4
+- id: 8.3.5
+  title_es: Un diseño que otros puedan fabricar o prestar
+  title_en: A design others can build or provide
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'El resultado dice cómo se hace, cómo se comprueba y qué cuidados pide un uso seguro.
+
+
+      Evidencia: planos, especificaciones o guías aprobadas.'
+    guidance_en: 'The result says how it is made, how it is checked and what care safe use demands.
+
+
+      Evidence: approved drawings, specifications or guides.'
+    section: 8.3.5
+- id: 8.3.6
+  title_es: Cambios de diseño con visto bueno
+  title_en: Design changes with a sign-off
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Antes de cambiar algo, mira a qué afecta, quién lo autoriza y qué hay que volver a probar.
+
+
+      Evidencia: registro de cambios con análisis y autorización.'
+    guidance_en: 'Before changing anything, see what it affects, who authorizes it and what must be tested
+      again.
+
+
+      Evidence: change log with analysis and authorization.'
+    section: 8.3.6
+- id: 8.4.1
+  title_es: Elegir y vigilar a quien trabaja para ti
+  title_en: Choosing and watching those who work for you
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Fija con qué criterios eliges proveedores, evalúalos antes y después, y actúa con los
+      que no cumplen.
+
+
+      Evidencia: proveedores evaluados con criterio, resultado y fecha.'
+    guidance_en: 'Set the criteria by which you choose suppliers, assess them before and after, and act
+      on those that fall short.
+
+
+      Evidence: assessed suppliers, with criteria, result and date.'
+    section: 8.4.1
+- id: 8.4.2
+  title_es: Más control donde un fallo ajeno te haría daño
+  title_en: More control where someone else's failure would hurt you
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Decide cuánto compruebas a cada proveedor según lo que afecte a tu cliente.
+
+
+      Evidencia: controles por proveedor y comprobaciones de lo recibido.'
+    guidance_en: 'Decide how much you check each supplier by how far it affects your customer.
+
+
+      Evidence: controls per supplier and checks of what was received.'
+    section: 8.4.2
+- id: 8.4.3
+  title_es: Pedidos a proveedores sin ambigüedades
+  title_en: Orders to suppliers with nothing left vague
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Escribe qué quieres, cómo lo aceptarás, quién puede hacerlo y si irás a comprobarlo.
+      Revísalo antes de enviarlo.
+
+
+      Evidencia: pedidos o contratos completos y revisados.'
+    guidance_en: 'Write what you want, how you will accept it, who may do it and whether you will go and
+      check. Read it over before sending it.
+
+
+      Evidence: complete, reviewed orders or contracts.'
+    section: 8.4.3
+- id: 8.5.1
+  title_es: Producir o prestar el servicio bajo control
+  title_en: Making the product or giving the service under control
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Da a cada persona instrucciones vigentes, medios adecuados y puntos de comprobación,
+      y evita los errores humanos previsibles.
+
+
+      Evidencia: instrucciones de trabajo y registros de comprobación.'
+    guidance_en: 'Give each person current instructions, suitable means and points at which to check,
+      and prevent foreseeable human error.
+
+
+      Evidence: work instructions and check records.'
+    section: 8.5.1
+- id: 8.5.2
+  title_es: Saber qué es cada cosa y de dónde viene
+  title_en: Knowing what each item is and where it came from
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Marca lo que produces y su estado. Si te piden seguir su rastro, usa un código único.
+
+
+      Evidencia: códigos, lotes o números de caso y un rastro de ejemplo.'
+    guidance_en: 'Mark what you produce and its status. If you must be able to trace it, use a unique
+      code.
+
+
+      Evidence: codes, batches or case numbers and one example trail.'
+    section: 8.5.2
+- id: 8.5.3
+  title_es: Cuidar lo que otros te confían
+  title_en: Looking after what others entrust to you
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Identifica y protege lo que es del cliente o del proveedor, datos incluidos. Si se pierde
+      o se daña, avísale.
+
+
+      Evidencia: registro de bienes y datos ajenos, y avisos enviados.'
+    guidance_en: 'Identify and protect what belongs to the customer or the supplier, data included. If
+      it is lost or damaged, tell them.
+
+
+      Evidence: register of others'' goods and data, and notices sent.'
+    section: 8.5.3
+- id: 8.5.4
+  title_es: Que llegue como salió
+  title_en: Making sure it arrives as it left
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Protege el resultado mientras lo manejas, almacenas, envías o transmites.
+
+
+      Evidencia: condiciones de almacenamiento, embalaje o envío y su control.'
+    guidance_en: 'Protect the result while you handle, store, send or transmit it.
+
+
+      Evidence: storage, packing or sending conditions and their control.'
+    section: 8.5.4
+- id: 8.5.5
+  title_es: Seguir ahí después de entregar
+  title_en: Still being there after you deliver
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Define garantía, soporte, mantenimiento y retirada según el riesgo, la vida del producto
+      y lo que dice el cliente.
+
+
+      Evidencia: condiciones de soporte y casos atendidos.'
+    guidance_en: 'Define warranty, support, maintenance and disposal by the risk, the life of the product
+      and what the customer says.
+
+
+      Evidence: support terms and cases dealt with.'
+    section: 8.5.5
+- id: 8.5.6
+  title_es: Cambiar la forma de trabajar sin perder calidad
+  title_en: Changing how you work without losing quality
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Revisa los cambios de producción o servicio antes de hacerlos, di quién los autoriza
+      y qué efecto tuvieron.
+
+
+      Evidencia: cambios revisados, autorizados y con resultado.'
+    guidance_en: 'Go over changes to production or service before making them, and say who authorizes
+      them and what effect they had.
+
+
+      Evidence: changes reviewed, authorized and with their outcome.'
+    section: 8.5.6
+- id: '8.6'
+  title_es: Nada sale sin que alguien lo dé por bueno
+  title_en: Nothing goes out until someone accepts it
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Comprueba lo previsto antes de entregar y deja constancia de quién dio el visto bueno.
+
+
+      Evidencia: comprobaciones finales y persona que autoriza.'
+    guidance_en: 'Make the planned checks before delivering and record who signed it off.
+
+
+      Evidence: final checks and the person who authorizes.'
+    section: '8.6'
+- id: '8.7'
+  title_es: Apartar lo que salió mal
+  title_en: Setting aside what went wrong
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Identifica lo que no cumple para que no se use. Decide si se corrige, se devuelve, se
+      para o se acepta con permiso del cliente.
+
+
+      Evidencia: registro de productos o servicios fallidos y qué se decidió.'
+    guidance_en: 'Identify what falls short so that it is not used. Decide whether to correct it, return
+      it, stop it or accept it with the customer''s permission.
+
+
+      Evidence: record of failed products or services and what was decided.'
+    section: '8.7'
+- id: 9.1.1
+  title_es: Decidir qué se mide y para qué
+  title_en: Deciding what to measure and why
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Elige pocas medidas, cómo y cuándo se toman y quién las estudia.
+
+
+      Evidencia: indicadores con historial.'
+    guidance_en: 'Choose a few measures, how and when they are taken and who studies them.
+
+
+      Evidence: indicators with history.'
+    section: 9.1.1
+- id: 9.1.2
+  title_es: Preguntar al cliente si está contento
+  title_en: Asking customers whether they are happy
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Recoge su opinión por la vía que encaje: encuestas, quejas, renovaciones, reuniones.
+      Usa lo que digan.
+
+
+      Evidencia: resultados de satisfacción y acciones que provocaron.'
+    guidance_en: 'Collect their opinion in whatever way fits: surveys, complaints, renewals, meetings.
+      Use what they say.
+
+
+      Evidence: satisfaction results and the actions they led to.'
+    section: 9.1.2
+- id: 9.1.3
+  title_es: Convertir los datos en conclusiones
+  title_en: Turning data into conclusions
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Estudia los resultados para saber si entregas bien, si los planes funcionan y qué proveedores
+      fallan.
+
+
+      Evidencia: informe de análisis con conclusiones.'
+    guidance_en: 'Study the results to learn whether you deliver well, whether the plans work and which
+      suppliers fail.
+
+
+      Evidence: analysis report with conclusions.'
+    section: 9.1.3
+- id: 9.2.1
+  title_es: Auditarse por dentro de forma periódica
+  title_en: Auditing yourself at regular intervals
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Comprueba cada cierto tiempo que el SGC cumple la norma y tus propias reglas, y que
+      se aplica de verdad.
+
+
+      Evidencia: informes de auditoría interna y muestras examinadas.'
+    guidance_en: 'Check at intervals that the QMS meets the standard and your own rules, and that it is
+      really applied.
+
+
+      Evidence: internal audit reports and samples examined.'
+    section: 9.2.1
+- id: 9.2.2
+  title_es: Un calendario de auditorías con auditores imparciales
+  title_en: An audit calendar with impartial auditors
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Planifica qué se audita y cuándo según su importancia. Nadie audita su propio trabajo.
+
+
+      Evidencia: programa anual, criterios, independencia del auditor e informe entregado.'
+    guidance_en: 'Plan what is audited and when by its importance. Nobody audits their own work.
+
+
+      Evidence: annual programme, criteria, auditor independence and delivered report.'
+    section: 9.2.2
+- id: 9.3.1
+  title_es: La dirección se sienta a revisar el SGC
+  title_en: Management sits down to review the QMS
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'La dirección decide a intervalos fijados si el sistema sigue siendo adecuado y suficiente.
+      Una vez al año es lo habitual.
+
+
+      Evidencia: calendario y convocatoria con asistencia de la dirección.'
+    guidance_en: 'At set intervals management decides whether the system is still suitable and sufficient.
+      Once a year is common.
+
+
+      Evidence: calendar and invitation with management attendees.'
+    section: 9.3.1
+- id: 9.3.2
+  title_es: Lo que se lleva a la revisión
+  title_en: What is brought to the review
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Prepara los datos: acciones abiertas, cambios, indicadores, auditorías, incidentes,
+      opiniones de clientes, riesgos y mejoras posibles.
+
+
+      Evidencia: informe previo que cubra cada punto.'
+    guidance_en: 'Prepare the inputs: open actions, changes, indicators, audits, incidents, customer views,
+      risks and possible improvements.
+
+
+      Evidence: pre-read that covers each item.'
+    section: 9.3.2
+- id: 9.3.3
+  title_es: Lo que se decide en la revisión
+  title_en: What the review decides
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'La reunión acaba con decisiones sobre mejoras y cambios, cada una con responsable y
+      fecha.
+
+
+      Evidencia: acta firmada y seguimiento de lo acordado.'
+    guidance_en: 'The meeting ends with decisions on improvements and changes, each with an owner and
+      a date.
+
+
+      Evidence: signed minutes and follow-up of what was agreed.'
+    section: 9.3.3
+- id: '10.1'
+  title_es: Mejorar lo que entregas y cómo lo haces
+  title_en: Improving what you deliver and how you do it
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Usa los datos, las quejas y la revisión de la dirección para elegir mejoras. Lleva un
+      único registro.
+
+
+      Evidencia: registro de mejoras con estado y efecto.'
+    guidance_en: 'Use the data, the complaints and the management review to choose improvements. Keep
+      a single log.
+
+
+      Evidence: improvement log with status and effect.'
+    section: '10.1'
+- id: '10.2'
+  title_es: Corregir el error y su causa, también si lo trae una queja
+  title_en: Correcting the error and its cause, even when a complaint brings it
+  applies_to: []
+  source: https://www.iso.org/standard/9001
+  attributes:
+    guidance_es: 'Atiende el problema, busca por qué pasó y si puede repetirse. Actúa sobre la causa y
+      comprueba que no vuelve.
+
+
+      Evidencia: no conformidades con causa, acción y comprobación.'
+    guidance_en: 'Deal with the problem, find why it happened and whether it can recur. Act on the cause
+      and check that it does not return.
+
+
+      Evidence: nonconformities with cause, action and check.'
+    section: '10.2'
