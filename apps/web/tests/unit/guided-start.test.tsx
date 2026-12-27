@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { cleanup, fireEvent, screen, within } from "@testing-library/react";
+import { cleanup, fireEvent, screen, waitFor, within } from "@testing-library/react";
 import { afterEach, expect, it, vi } from "vitest";
 import { OverviewDashboard } from "@/components/overview-dashboard";
 import type { Readiness } from "@/lib/api/register-hooks";
@@ -47,7 +47,7 @@ it("asks one question at a time, with nothing chosen, and saves each answer", as
   expect(await posted(requests, "/start/answers")).toEqual({ question: "one", options: ["a"] });
 
   const second = await screen.findByRole("heading", { name: "Question two?" });
-  expect(document.activeElement).toBe(second);
+  await waitFor(() => expect(document.activeElement).toBe(second));
   const box = (name: string) => screen.getByRole("checkbox", { name }) as HTMLInputElement;
   fireEvent.click(box("Option a")); fireEvent.click(box("Option b"));
   expect([box("Option a").checked, box("Option b").checked]).toEqual([true, true]);
