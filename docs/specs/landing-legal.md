@@ -174,7 +174,7 @@ repository (four reference sites rendered and measured; techniques mapped to ori
 - [ ] **Proof strip:** it states only facts true at publish time:
       - 73 medidas con el texto oficial del BOE;
       - evidencias revisadas por el equipo de Atesta;
-      - diseñado para alojarse en España (eu-south-2) until hosting is live;
+      - designed to be hosted in the EU, until hosting is live (ADR-022, #892);
       - solo lectura en tus sistemas;
       - ninguna IA decide si cumples.
 - [ ] **No person's name on public pages:** the in-app reviewer display is unchanged.
@@ -245,13 +245,14 @@ A3, /seguridad and /consultoras (#381):
 
 **/seguridad**
 - [ ] **Not live yet:** the page says plainly that hosting is not live. The region reads
-      "diseñada para desplegarse en AWS eu-south-2 (Aragón)" (owner, 23/11/2026).
+      "designed to run on OVHcloud, inside the EU", in France, Germany or Poland (ADR-022, #892; it
+      replaces AWS in Spain, owner, 23/11/2026).
 - [ ] **What Atesta can touch:** a plain diagram with a text equivalent.
       - Your systems (Microsoft 365 and Google Workspace, both "Próximamente") go, read only, to
         one isolated scan container, then to Atesta.
       - No write path exists.
-- [ ] **Residency:** the ADR-007 exceptions are named: sign-in email from Paris (EU), and
-      CloudFront transit, encrypted and never stored.
+- [ ] **Residency:** the exception of ADR-022 is named: sign-in and email use AWS, in the EU, and the page
+      says what data goes there, credentials included. The alarms leave from AWS too, with no customer data. CloudFront is no longer in the path.
 - [ ] **Stored and never stored:** as SECURITY.md "Data handling" lists them. Retention is
       "published before the first customer".
 - [ ] **How each rule holds:** read-only grants checked before every scan; Postgres RLS that
@@ -330,7 +331,7 @@ and ring diagram. Every other criterion stays.
 **Copy**
 - [ ] **Tone:** direct and sober. Each line states a task or a fact a security lead or an IT
       consultant would say. No aphorisms, puns, triads or taglines.
-- [ ] **Jargon:** "eu-south-2", "MCP", "control común" and "rutinas" are explained in place or not used.
+- [ ] **Jargon:** "MCP", "control común" and "rutinas" are explained in place or not used.
       "Rutinas" is not used: the term is "registros periódicos" across the site and the console (#423).
 - [ ] **Banned:** a unit test keeps the replaced lines out of both message files (for example "El
       ENS no cabe en una hoja de cálculo", "Tu próxima auditoría, preparada.", "Míralo con tus
@@ -620,8 +621,8 @@ Legal pages (Spanish is the binding version)
       NIF, codes of conduct (none). 10.1 f) does not apply while no price is shown.
 - [ ] `/privacidad` gives the information in RGPD art. 13.1 and 13.2 for each processing:
       controller and contact; DPO (only if appointed); purposes and legal basis; legitimate
-      interests where art. 6.1 f) is the basis; recipients (processors such as AWS in
-      eu-south-2); international transfers (none intended outside the EU/EEA; state the
+      interests where art. 6.1 f) is the basis; recipients (processors: OVHcloud, and AWS for
+      sign-in and email); international transfers (none intended outside the EU/EEA; state the
       safeguards if a processor's contract allows one); retention; rights under arts. 15 to 22;
       complaint to the AEPD; whether giving the data is required; automated decisions (none:
       ADR-005). The first layer next to any data collection follows LOPDGDD art. 11.2.

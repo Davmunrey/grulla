@@ -40,11 +40,12 @@ it("turns both pages on in the site map", () => {
   expect(LINKS.map((l) => l.href)).toEqual(expect.arrayContaining(["/security", "/consultancies"]));
 });
 
-it("/security says hosting is designed for eu-south-2, not live, and draws what Grulla can touch", () => {
+it("/security says hosting is designed for OVHcloud in the EU, not live, and draws what Grulla can touch", () => {
   renderWithProviders(<Seguridad />);
   expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
   const main = screen.getByRole("main");
-  expect(main.textContent).toContain("designed to be deployed in AWS eu-south-2 (Aragón)");
+  expect(main.textContent).toContain("Grulla is designed to run on OVHcloud, inside the EU: every database, file and backup in France, Germany or Poland");
+  expect(main.textContent).toContain("Grulla is not in production yet");
   expect(main.textContent).not.toMatch(/Muñoz|Davmunrey/);
   const diagram = screen.getByRole("figure", { name: /What Grulla can touch/i });
   for (const name of ["Microsoft 365", "Google Workspace"]) {
@@ -54,11 +55,14 @@ it("/security says hosting is designed for eu-south-2, not live, and draws what 
   expect(diagram.textContent).toMatch(/No write permissions/i);
 });
 
-it("/security names both residency exceptions of ADR-007", () => {
+it("/security names what stays with AWS and what goes there (ADR-022, issue 892)", () => {
   renderWithProviders(<Seguridad />);
   const text = screen.getByRole("main").textContent ?? "";
-  expect(text).toContain("Paris");
-  expect(text).toContain("CloudFront");
+  expect(text).toMatch(/Sign-in and email would use Amazon Web Services, also in the EU/);
+  expect(text).toContain("sign-in data such as passwords");
+  expect(text).toContain("never your evidence");
+  expect(text).toMatch(/alarms.*no customer data/);
+  expect(text + JSON.stringify(en.meta)).not.toMatch(/CloudFront|eu-south-2|Aragón|data in Spain/);
 });
 
 it("/consultancies shows a sample portfolio with the console's own column names and fictitious clients", () => {
