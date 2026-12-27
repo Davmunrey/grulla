@@ -6,6 +6,7 @@ import { AssistantLauncher } from "@/components/assistant/launcher";
 import { FrameworkMappingTable } from "@/components/framework-mapping";
 import { PageTrail } from "@/components/public/page-trail";
 import { CHECKS } from "@/components/public/site-map";
+import { PeopleScene } from "@/components/public/people";
 import { legalEntity } from "@/content/legal-entity";
 import type { ComparisonCatalog } from "@/lib/catalog/frameworks";
 
@@ -43,6 +44,8 @@ export function ComparePage({ catalog }: { catalog: ComparisonCatalog }) {
           <p className="text-sm text-muted">{t("table.note")}</p>
         </div>
       </section>
+
+      <PeopleScene scene="frameworks" flip />
 
       <section className="page-band" aria-labelledby="compare-start">
         <h2 id="compare-start" className="landing-h2">{t("start.title")}</h2>

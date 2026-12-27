@@ -5,6 +5,7 @@ import { AssistantLauncher } from "@/components/assistant/launcher";
 import { BrandMark } from "@atesta/ui/brand-mark";
 import { Icon } from "@atesta/ui/icons";
 import { ViewFrame } from "@/components/landing/view-frame";
+import { PeopleScene } from "@/components/public/people";
 import fixture from "@/content/landing-fixture.json";
 import { legalEntity } from "@/content/legal-entity";
 
@@ -73,6 +74,8 @@ export default function Consultoras() {
         </div>
         <div id="portfolio" className="product-view"><PortfolioView /></div>
       </section>
+
+      <PeopleScene scene="clients" />
 
       <section id="brand" className="page-band framework-split" aria-labelledby="consultancies-brand">
         <div className="page-band-copy">

@@ -5,6 +5,7 @@ import { AssistantLauncher } from "@/components/assistant/launcher";
 import { AsksCard } from "@/components/landing/rehearsal-story";
 import { PageIndex } from "@/components/public/page-index";
 import { TrySection } from "@/components/public/rehearsal-try";
+import { PeopleScene } from "@/components/public/people";
 import { legalEntity } from "@/content/legal-entity";
 import type { HomeCatalog } from "@/lib/catalog/frameworks";
 
@@ -33,6 +34,8 @@ export function RehearsalPage({ catalog }: { catalog: HomeCatalog }) {
       </section>
 
       <TrySection />
+
+      <PeopleScene scene="rehearsal" />
 
       <section id="sample" className="page-band" aria-labelledby="sample-title">
         <h2 id="sample-title" className="landing-h2">{t("draw.title")}</h2>

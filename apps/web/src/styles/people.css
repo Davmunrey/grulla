@@ -1,0 +1,81 @@
+/* People at work (landing-legal amendment A13): the team of the home, a photo for each reader and one scene for each subpage. */
+@layer components {
+  .team { background: var(--color-ink); color: var(--color-on-ink); }
+  .team-stage { position: relative; display: grid; grid-template-rows: auto minmax(6rem, 1fr) auto auto; gap: 0.75rem; min-height: 100svh; overflow: clip; padding: clamp(2rem, min(8svh, 4vw), 6rem) max(1.25rem, calc((100% - 73.5rem) / 2)) 1.5rem; }
+  /* On a phone the photo starts where the copy ends, with the heads at its top, and the tasks cover its lower half. */
+  .team-photo { position: relative; grid-area: 2 / 1 / 4 / 2; margin-inline: -1.25rem; overflow: clip; }
+  .team-photo img { position: absolute; top: -34%; width: 100%; height: 100%; object-fit: cover; object-position: 5% 0; }
+  .team-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(var(--color-ink), transparent 10%, transparent 35%, var(--color-ink) 65%); }
+  .team-copy, .team-parts, .team-note { position: relative; }
+  .team-copy { grid-area: 1 / 1; isolation: isolate; display: grid; gap: 1rem; max-width: 38rem; }
+  .team-copy p { max-width: 34rem; font-size: 1.125rem; color: var(--color-on-ink); }
+  /* On a phone the tasks lie one under another, so each flies in almost level and none crosses the others. */
+  .team-parts { --lift: 2vh; --tilt: 6deg; grid-area: 3 / 1; display: grid; gap: 0.625rem; align-self: end; margin-bottom: 1rem; }
+  .team-parts li { display: grid; grid-template-columns: 1fr auto; align-items: baseline; padding: 0.5rem 0.875rem; border-radius: var(--radius-lg); background: var(--color-panel); color: var(--color-fg); }
+  .team-role { font-family: var(--font-display); font-size: 1.125rem; font-weight: 600; }
+  .team-task { grid-area: 2 / 1 / 3 / 3; font-size: 0.875rem; }
+  .team-task .lv-code { margin-right: 0.25rem; }
+  .team-due { font-size: 0.875rem; color: var(--color-muted); }
+  .team-note { grid-area: 4 / 1; font-size: 0.8125rem; color: var(--color-on-ink); }
+  .why-photo { width: 100%; height: auto; margin-bottom: 0.75rem; border-radius: var(--radius-lg); }
+  @media (min-width: 64rem) {
+    .team-photo { position: absolute; grid-area: auto; inset: 0; margin: 0; }
+    .team-photo img { position: static; object-position: 50% 0; }
+    /* The dark ground belongs to the copy, so it covers it whole at any size of the window. */
+    .team-copy::before { content: ""; position: absolute; z-index: -1; inset: -50vh -45vw -7rem -50vw; background: linear-gradient(var(--color-ink) calc(100% - 7rem), transparent); mask-image: linear-gradient(to right, var(--color-ink) calc(100% - 45vw), transparent); opacity: 0.92; }
+    .team-photo::after { background: linear-gradient(transparent 72%, color-mix(in srgb, var(--color-ink) 75%, transparent)), color-mix(in srgb, var(--color-ink) 08%, transparent); }
+    .team-parts li { padding: 0.75rem 1rem; }
+    .team-parts { --lift: 30vh; --tilt: 24deg; margin-bottom: 1.5rem; grid-template-columns: repeat(3, minmax(0, 18.5rem)); justify-content: space-between; }
+  }
+  @supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) and (min-height: 40rem) {
+      .team { height: 260svh; view-timeline: --team block; }
+      .team-stage { position: sticky; top: 0; height: 100svh; }
+      .team-photo, .team-photo img, .team-copy, .team-parts li { animation: team-frame linear both; animation-timeline: --team; }
+      .team-photo { animation-range: contain 0% contain 40%; }
+      .team-photo img { animation-name: team-zoom; animation-range: entry 30% contain 100%; }
+      .team-copy { animation-name: team-rise; animation-range: contain 4% contain 30%; }
+      .team-parts li { animation-name: team-left; animation-range: contain 36% contain 56%; }
+      .team-parts li:nth-child(2) { animation-name: team-right; animation-range: contain 46% contain 66%; }
+      .team-parts li:nth-child(3) { animation-name: team-below; animation-range: contain 56% contain 76%; }
+      @media (min-width: 64rem) {
+        .team-parts li:nth-child(2) { animation-name: team-below; }
+        .team-parts li:nth-child(3) { animation-name: team-right; }
+      }
+    }
+  }
+  @keyframes team-frame { from { clip-path: inset(14% 10% 10% 34% round 1rem); } to { clip-path: inset(0 round 0); } }
+  @keyframes team-zoom { from { transform: scale(1.35); } to { transform: scale(1); } }
+  /* The copy moves but never fades: it can be read wherever the reader stops. */
+  @keyframes team-rise { from { transform: translateY(3rem); } }
+  @keyframes team-left { from { opacity: 0; transform: translate(-60vw, calc(var(--lift) * -0.7)) rotate(calc(var(--tilt) * -1)); } }
+  @keyframes team-below { from { opacity: 0; transform: translateY(50vh) rotate(calc(var(--tilt) / 2)) scale(1.1); } }
+  @keyframes team-right { from { opacity: 0; transform: translate(60vw, calc(var(--lift) * -1)) rotate(var(--tilt)); } }
+
+  .people-scene { display: grid; background: var(--color-ink); color: var(--color-on-ink); overflow: clip; }
+  .people-photo { overflow: clip; }
+  .people-photo img { display: block; width: 100%; height: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+  .people-scene figcaption { display: grid; align-content: center; gap: 1.5rem; padding: 2rem 1.25rem 2.5rem; }
+  .people-line { max-width: 20ch; font-family: var(--font-display); font-size: clamp(1.75rem, 1.3rem + 1.7vw, 2.75rem); font-weight: 600; line-height: 1.15; letter-spacing: -0.02em; text-wrap: balance; }
+  .landing-why > .people-note { margin-top: 1.5rem; color: var(--color-muted); }
+  .people-note { font-size: 0.8125rem; }
+  @media (min-width: 64rem) {
+    /* The sentence keeps to the content column and its width; the photo takes the rest, to the edge of the window. */
+    .people-scene { --edge: max(1.25rem, calc((100% - 73.5rem) / 2)); grid-template-columns: minmax(0, 1fr) minmax(0, 28rem) var(--edge); }
+    .people-photo img { aspect-ratio: 16 / 9; max-height: 40rem; }
+    .people-scene figcaption { padding: 3rem 0 3rem 4rem; }
+    .people-scene[data-flip] { grid-template-columns: var(--edge) minmax(0, 28rem) minmax(0, 1fr); }
+    .people-scene[data-flip] .people-photo { grid-area: 1 / 3; }
+    .people-scene[data-flip] figcaption { grid-area: 1 / 2; padding: 3rem 3rem 3rem 0; }
+  }
+  @supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) {
+      .people-scene { view-timeline: --people block; --from: -1; }
+      .people-scene[data-flip] { --from: 1; }
+      .people-photo img, .people-line { animation: people-photo linear both; animation-timeline: --people; animation-range: entry 0% cover 50%; }
+      .people-line { animation-name: people-line; animation-range: entry 25% cover 42%; }
+    }
+  }
+  @keyframes people-photo { from { transform: translateX(calc(var(--from) * 8%)) scale(1.2); } }
+  @keyframes people-line { from { transform: translateY(2rem); } }
+}

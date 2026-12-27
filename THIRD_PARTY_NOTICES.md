@@ -24,6 +24,29 @@ Some packs in `catalog/frameworks/` quote a text that has its own licence. Each 
 | `uk_cyber_essentials` | NCSC, Cyber Essentials: Requirements for IT Infrastructure v3.3, Crown copyright | [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) |
 | `vda_isa_2027` | VDA ISA catalogue, ISA2027, © 2026 ENX Association; Data Protection part, © VDA | [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/) with the special terms of its section 9; quoted unchanged |
 
+## Photos of the public site
+
+The photos in `apps/web/public/people/` come from Unsplash under the [Unsplash License](https://unsplash.com/license): free
+commercial use, no attribution required. They are cropped, resized and toned. The people in them are not the Grulla team, customers
+or partners, and the site says that each photo is illustrative. Unsplash does not guarantee a release from each person shown:
+confirm it, or replace the photo, before the site is public.
+
+| Photo | Photographer | Source |
+| --- | --- | --- |
+| `team` | Compagnons | https://unsplash.com/photos/people-working-in-sunlit-office-workspace-AQTA5E6mCNU |
+| `company` | Compagnons | https://unsplash.com/photos/people-coding-at-monitors-in-workspace-Im_cQ6hQo10 |
+| `consultancy` | "X" | https://unsplash.com/photos/woman-and-man-sitting-in-front-of-monitor-IgUR1iX0mqM |
+| `auditor` | Mushvig Niftaliyev | https://unsplash.com/photos/two-men-working-on-computers-in-an-office-HQRrEUTBfaU |
+| `product` | Sable Flow | https://unsplash.com/photos/people-in-sunlit-office-workspace-meeting-KHpjeuaWOec |
+| `ens` | Vitaly Gariev | https://unsplash.com/photos/a-group-of-people-sitting-around-a-table-omGSZqBXkqY |
+| `security` | Sammyayot254 | https://unsplash.com/photos/man-in-blue-denim-button-up-shirt-standing-beside-white-metal-frame-knUZi7dzb58 |
+| `clients` | TheStandingDesk | https://unsplash.com/photos/man-in-blue-and-white-plaid-dress-shirt-sitting-beside-man-in-blue-dress-shirt-rV_jbvr12i4 |
+| `audit` | sarah b | https://unsplash.com/photos/a-few-people-working-at-a-table-BJqzjxwQhK8 |
+| `rehearsal` | Christina @ wocintechchat.com | https://unsplash.com/photos/two-women-sitting-beside-table-and-talking-LQ1t-8Ms5PY |
+| `frameworks` | LinkedIn Sales Solutions | https://unsplash.com/photos/woman-in-black-blazer-sitting-at-the-table-Jk3u514GJes |
+| `framework` | Dylan Gillis | https://unsplash.com/photos/people-sitting-on-chair-in-front-of-table-while-holding-pens-during-daytime-KdeqA3aTnBY |
+| `help` | Vitaly Gariev | https://unsplash.com/photos/a-man-and-a-woman-sitting-at-a-table-looking-at-a-laptop-6UEyCVPkjys |
+
 ## Logos of connected services
 
 Each logo in `apps/web/public/connector-logos/` is its owner's trademark, outside this repository's
