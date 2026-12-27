@@ -56,7 +56,6 @@ export function LandingPage({ catalog }: { catalog: HomeCatalog }) {
             <p className="why-body">{t(`why.${key}.body`)}{key === "consultancy" ? <> <a href="/consultancies">{t("why.consultancy.link")}</a></> : null}</p>
           </div>
         </li>)}</ul>
-        <p className="people-note">{people("note")}</p>
       </section>
 
       <section className="landing-band landing-split" aria-labelledby="questions-title">

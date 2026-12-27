@@ -4,7 +4,7 @@ import { useTranslations } from "next-intl";
 export type Scene = "product" | "ens" | "security" | "clients" | "audit" | "rehearsal" | "frameworks" | "framework" | "help";
 
 /** One photo of people at work beside one sentence about them (landing-legal amendment A13). The people are models of
- *  a stock library: the caption says so, and no text presents them as the Grulla team or as customers. */
+ *  a stock library: no text presents them as the Grulla team or as customers. */
 export function PeopleScene({ scene, flip = false }: { scene: Scene; flip?: boolean }) {
   const t = useTranslations("people");
   return <figure className="people-scene" data-flip={flip || undefined}>
@@ -15,7 +15,6 @@ export function PeopleScene({ scene, flip = false }: { scene: Scene; flip?: bool
     </div>
     <figcaption>
       <p className="people-line">{t(`${scene}.line`)}</p>
-      <p className="people-note">{t("note")}</p>
     </figcaption>
   </figure>;
 }

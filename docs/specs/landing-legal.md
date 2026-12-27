@@ -599,8 +599,8 @@ A requirement is answered by somebody. The site shows those people, and never sa
 - [x] **A photo for each reader** in "Why Grulla, depending on your role".
 - [x] **One scene on each subpage:** `/product`, `/ens` (after its story), `/security`, `/consultancies`, `/auditors`, `/audit-rehearsal`,
       `/frameworks`, each framework's page and `/help`. One photo and one sentence about the people in that situation.
-- [x] **Honest:** the people are models. Every scene says "Illustrative photo", no text presents them as the Grulla team, customers or
-      partners, and there are no names or quotes. A photo of whoever answers goes on `/contact` only when it is real.
+- [x] **Honest:** the people are models. No text presents them as the Grulla team, customers or
+      partners, and there are no names or quotes. The photos carry no note (owner, 27/12/2026: "Quiero que quites el texto "Illustrative photo.""). A photo of whoever answers goes on `/contact` only when it is real.
 - [x] **Sober where it matters:** no photo on the legal pages, sign-in, status, the API and MCP reference or the self-checks.
 - [x] **Light:** WebP in two sizes, loaded late, with their place kept. The sentence sits beside the photo, never on it; on the home it sits
       on a darkened part with nobody behind it.

@@ -11,7 +11,7 @@ const TASKS = [
 ] as const;
 
 /** The people behind the requirements (landing-legal amendment A13): each open task flies to whoever answers for it.
- *  The photo is of models, and the note under the tasks says so. */
+ *  The photo is of models: no text presents them as the Grulla team or as customers. */
 export function TeamScene() {
   const t = useTranslations("landing");
   const people = useTranslations("people");
@@ -32,7 +32,7 @@ export function TeamScene() {
         <p className="team-task"><span className="lv-code">{code}</span> {plan(key)}</p>
         <p className="team-due">{format.dateTime(new Date(`${fixture.breadth.plan[key]}T00:00:00Z`), { dateStyle: "medium", timeZone: "UTC" })}</p>
       </li>)}</ul>
-      <p className="team-note">{people("note")} {t("sample")}</p>
+      <p className="team-note">{t("sample")}</p>
     </div>
   </section>;
 }

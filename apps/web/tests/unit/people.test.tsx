@@ -16,12 +16,12 @@ vi.mock("next/navigation", () => ({ usePathname: () => "/" }));
 afterEach(cleanup);
 
 const WEB = join(import.meta.dirname, "../..");
-const { note, team: teamPhoto, company, consultancy, auditor, ...scenes } = en.people;
+const { team: teamPhoto, company, consultancy, auditor, ...scenes } = en.people;
 const readers = { company, consultancy, auditor };
 const SCENES = Object.keys(scenes) as Scene[];
 const files = (img: Element) => [img.getAttribute("src")!, ...(img.getAttribute("srcset") ?? "").split(",").map((s) => s.trim().split(" ")[0]!)].filter(Boolean);
 
-it("gives every scene a photo that exists, loads late, keeps its place and says it is illustrative", () => {
+it("gives every scene a photo that exists, loads late and keeps its place", () => {
   expect(SCENES).toHaveLength(9);
   for (const scene of SCENES) {
     renderWithProviders(<PeopleScene scene={scene} />);
@@ -31,7 +31,6 @@ it("gives every scene a photo that exists, loads late, keeps its place and says 
     expect(img.getAttribute("loading")).toBe("lazy");
     expect(img.getAttribute("width") && img.getAttribute("height")).toBeTruthy();
     expect(within(figure).getByText(scenes[scene].line)).toBeTruthy();
-    expect(within(figure).getByText(note)).toBeTruthy();
     cleanup();
   }
 });
@@ -43,8 +42,7 @@ it("shows the team of the home with the tasks of the sample plan, and a photo fo
   // The same rows as the plan in the registers: the home never tells two stories about one task.
   const plan = en.landing.view.breadth.plan;
   for (const task of [plan.accounts, plan.restore, plan.supplier]) expect(screen.getAllByText(new RegExp(task)).length, task).toBeGreaterThan(1);
-  expect(within(team).getByText(`${note} ${en.landing.sample}`)).toBeTruthy();
-  expect(within(screen.getByRole("region", { name: en.landing.why.title })).getByText(note)).toBeTruthy();
+  expect(within(team).getByText(en.landing.sample)).toBeTruthy();
   for (const { alt } of [teamPhoto, ...Object.values(readers)]) {
     const img = screen.getByRole("img", { name: alt });
     for (const file of files(img)) expect(existsSync(join(WEB, "public", file)), file).toBe(true);
@@ -57,6 +55,12 @@ it("puts one scene on a subpage", () => {
     expect(document.querySelectorAll(".people-scene")).toHaveLength(1);
     cleanup();
   }
+});
+
+it("never presents the people of the photos as the Grulla team, customers or partners", () => {
+  // The owner asked for no note on the photos (27/12/2026), so the texts beside them carry the whole care.
+  const texts = Object.values(en.people).flatMap((scene) => Object.values(scene)).join(" ") + en.landing.team.title + en.landing.team.body;
+  expect(texts).not.toMatch(/illustrative|\bour (team|people|customers|clients|partners)|the Grulla team|\bmeet /i);
 });
 
 it("records the source of every photo", () => {

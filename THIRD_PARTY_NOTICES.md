@@ -28,7 +28,7 @@ Some packs in `catalog/frameworks/` quote a text that has its own licence. Each 
 
 The photos in `apps/web/public/people/` come from Unsplash under the [Unsplash License](https://unsplash.com/license): free
 commercial use, no attribution required. They are cropped, resized and toned. The people in them are not the Grulla team, customers
-or partners, and the site says that each photo is illustrative. Unsplash does not guarantee a release from each person shown:
+or partners, and no text of the site presents them as such. Unsplash does not guarantee a release from each person shown:
 confirm it, or replace the photo, before the site is public.
 
 | Photo | Photographer | Source |
