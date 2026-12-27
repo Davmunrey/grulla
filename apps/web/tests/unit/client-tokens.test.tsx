@@ -71,7 +71,7 @@ it("saves the list as a spreadsheet that runs no client's name as a formula, and
   fireEvent.click(screen.getByRole("button", { name: "Select all" }));
   fireEvent.click(screen.getByRole("button", { name: "Create 1 token" }));
   await screen.findByLabelText("Tokens created");
-  expect(document.activeElement).toBe(screen.getByLabelText("Tokens created")); // it is below the form
+  await waitFor(() => expect(document.activeElement).toBe(screen.getByLabelText("Tokens created"))); // it is below the form
   expect(leaving()).toBe(true);
   fireEvent.click(screen.getByRole("button", { name: "Download the list" }));
   const [file, name] = vi.mocked(saveFile).mock.calls[0]!;

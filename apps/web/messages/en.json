@@ -4020,7 +4020,7 @@
       },
       "recipients": {
         "title": "Recipients",
-        "body": "Processors that provide the infrastructure, such as Amazon Web Services in its Spain region (eu-south-2). [PENDING] Full list of processors."
+        "body": "Processors planned for the infrastructure: OVHcloud, for the servers and the data, and Amazon Web Services, for sign-in and email, both in the EU. [PENDING] Full list of processors."
       },
       "transfers": {
         "title": "International transfers",
@@ -4970,7 +4970,7 @@
     },
     "region": {
       "title": "Where your data lives",
-      "body": "Grulla is designed to be deployed in AWS eu-south-2 (Aragón): every database and all compute in Spain. There are two exceptions, and we disclose them: sign-in emails are sent from Paris, inside the EU, and AWS's CloudFront network carries requests encrypted, without storing them."
+      "body": "Grulla is designed to run on OVHcloud, inside the EU: every database, file and backup in France, Germany or Poland. Sign-in and email would use Amazon Web Services, also in the EU: names, email addresses, sign-in data such as passwords, and what each email says, never your evidence. So would the alarms, with no customer data."
     },
     "data": {
       "title": "What we keep and what we do not",
@@ -7420,7 +7420,7 @@
     },
     "security": {
       "title": "Security: what we read and where your data lives · Grulla",
-      "description": "Read-only permissions, data in Spain and the rules behind each of Grulla's security promises."
+      "description": "Read-only permissions, data in the EU and the rules behind each of Grulla's security promises."
     },
     "help": {
       "title": "Help · Grulla",

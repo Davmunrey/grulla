@@ -26,7 +26,8 @@ it("drafts the privacy policy with one section per RGPD article 13 item", () => 
   renderWithProviders(<Privacy />);
   expect(screen.getByRole("heading", { level: 1, name: "Privacy policy" })).toBeTruthy();
   expect(screen.getAllByRole("heading", { level: 2 })).toHaveLength(12);
-  expect(screen.getByText(/eu-south-2/)).toBeTruthy();
+  expect(screen.getByText(/OVHcloud.*Amazon Web Services.*EU/)).toBeTruthy(); // ADR-022, issue 892
+  expect(document.body.textContent).not.toMatch(/eu-south-2|Spain region/);
   for (const section of document.querySelectorAll("main section")) expect(within(section as HTMLElement).getByText("Draft")).toBeTruthy();
 });
 
