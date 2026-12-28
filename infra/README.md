@@ -11,6 +11,12 @@ infra/
   entra/          the Microsoft app registration, as code
   envs/dev/
   envs/prod/
+  ovh/            production on OVHcloud (below)
+  scan-launcher/  starts one scan container per request on the OVHcloud jobs server
+  egress/         the scan proxy's allowlist of hosts, written by build.py from catalog/connectors/
+  branding/       logo and colours of the hosted sign-in pages
+  i18n/           texts of the sign-in emails
+  tests/          security settings of all of it, checked without applying anything
 ```
 
 `ovh/` is production on OVHcloud, inside the EU (ADR-022; docs/specs/eu-hosting.md).

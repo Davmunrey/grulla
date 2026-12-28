@@ -72,7 +72,7 @@ the tool record it directly, with its own timestamp and reference.
 - **Evidence:** `source_type` gains `api`, which must name its token in `source_id`.
 - **Database access:** the endpoint reads the token through a named read policy, `api_token_read`,
   keyed on the token's SHA-256. It then enters the organization's context for a new reason,
-  `api_token`. This is ADR-012 amendment 5, proposed.
+  `api_token`. This is ADR-012 amendment 5, accepted.
 - **Secrets:** tokens are never logged (rule 2). The prefix identifies a token in the UI and in
   support conversations.
 

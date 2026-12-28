@@ -21,7 +21,7 @@ What each kind of test proves, where a new one goes and what none of them covers
 | API and database | `apps/api/tests/db` | Endpoints, roles, tenant isolation and audit events, on PostgreSQL | `python` |
 | Repository rules | `apps/api/tests` | The catalog, the API contract, claims in texts, CI settings, documents | `python` |
 | Worker, operator and MCP | `apps/worker/tests`, `apps/operator/tests`, `apps/mcp/tests` | Jobs, the staff permission matrix, the agent tools | `python` |
-| Infrastructure code | `infra/tests` | Security settings in the OpenTofu files, without applying them | `python` |
+| Infrastructure code | `infra/tests`, `infra/ovh/plan.tftest.hcl`, `infra/ovh/identity/plan.tftest.hcl` | Security settings in the OpenTofu files, without applying them | `python` (`infra/tests`), `infra` (the rest) |
 | Scanner wrapper | `scanner/tests` | Read-only verification, secret scrubbing, exit codes | `python` |
 | Scanner image | `scanner/golden.sh` | The real image runs offline and gives the expected output | `scanner` |
 | Web components | `apps/web/tests/unit`, `apps/operator-web/tests/unit` | Screens, permissions, the Spanish of what leaves Grulla | `web` |

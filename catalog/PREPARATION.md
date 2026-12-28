@@ -1,18 +1,18 @@
 # Framework preparation inventory
 
-Counted on 2026-12-25. These are the six frameworks of the product's planned initial order,
+Counted on 2026-12-28. These are the six frameworks of the product's planned initial order,
 not a claim that every organization needs every certification or that all regimes are certifications.
 The [readiness inventory](../docs/status/dashboard-readiness.md#framework-packs) lists every pack with its
 version and what it lacks; a test keeps its counts equal to the catalog.
 
 | Pack | Content | Mappings (reviewed) | Common controls they use |
 | --- | --- | --- | --- |
-| ENS | 73 Annex II measures, official Spanish | 106 (9) | 42 |
-| NIS2 | 23 requirements from Art. 20, 21(1)-(4) and 23(1)-(4), official Spanish and English; the national measures notified by the 27 Member States as context (none for Spain on 2026-11-24, unsigned). The Implementing Regulation (EU) 2024/2690 has its own pack | 51 (3) | 32 |
-| ISO/IEC 27001:2022 | Reference pack: 123 identifiers (30 of clauses 4 to 10, 93 of Annex A) with Grulla guides; no ISO text | 220 (0) | 44 |
-| GDPR | 50 requirements, official Spanish and English: the articles that bind controllers and processors. The LOPDGDD has its own pack | 109 (3) | 35 |
-| DORA | 22 requirements, one per article (Art. 5-14, 16-19, 23-30), official Spanish and English; seven technical standards in their own packs (`docs/specs/dora-technical-standards.md`) | 66 (4) | 37 |
-| SOC 2 | Reference pack: 61 criterion identifiers with Grulla guides; no AICPA text | 133 (0) | 43 |
+| ENS | 73 Annex II measures, official Spanish | 118 (9) | 53 |
+| NIS2 | 23 requirements from Art. 20, 21(1)-(4) and 23(1)-(4), official Spanish and English; the national measures notified by the 27 Member States as context (none for Spain on 2026-11-24, unsigned). The Implementing Regulation (EU) 2024/2690 has its own pack | 59 (3) | 40 |
+| ISO/IEC 27001:2022 | Reference pack: 123 identifiers (30 of clauses 4 to 10, 93 of Annex A) with Grulla guides; no ISO text | 232 (0) | 55 |
+| GDPR | 50 requirements, official Spanish and English: the articles that bind controllers and processors. The LOPDGDD has its own pack | 116 (3) | 42 |
+| DORA | 22 requirements, one per article (Art. 5-14, 16-19, 23-30), official Spanish and English; seven technical standards in their own packs (`docs/specs/dora-technical-standards.md`) | 75 (4) | 46 |
+| SOC 2 | Reference pack: 61 criterion identifiers with Grulla guides; no AICPA text | 145 (0) | 54 |
 
 No pack has assessments enabled for scoring. The 61 common controls, 27 documentary and 34 technical, are
 shared, not multiplied by framework. A preparation reference is not a normative mapping. Each pack's

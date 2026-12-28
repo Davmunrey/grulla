@@ -1,6 +1,6 @@
 # Spec: public API reference and MCP guide
 
-- Issue: #334. Builds on `api-keys-v2.md` and `mcp-server.md` (ADR-016, proposed). Follows
+- Issue: #334. Builds on `api-keys-v2.md` and `mcp-server.md` (ADR-016, accepted). Follows
   `landing-legal.md` (public pages, L3 honesty) and `claims-honesty.md`.
 - Status: built. Its issues are closed and the code is in `main` (2026-12-25; the criteria below were
   not checked again one by one).
