@@ -54,14 +54,13 @@ score, and is released only after a qualified reviewer signs it off and the owne
   - NIS2 Art. 20, 21 and 23 are in (#148), as are GDPR Art. 32 to 34 (#150) and DORA Chapters II to V (#152), in official ES and EN.
   - Implementing Regulation (EU) 2024/2690, the LOPDGDD security provisions and seven DORA technical standards are in as drafts: (EU) 2024/1773, 2024/1774, 2024/2956, 2025/301, 2025/302, 2025/532 and 2025/1190.
   - The rest of the GDPR, the Cyber Resilience Act, the EU AI Act and NIST CSF 2.0 are in as drafts with official text, and ISO/IEC 27017, 27018, 27701 and 42001 as reference packs (`docs/specs/european-frameworks.md`), as are ISO 22301 (continuity) and ISO 9001 (quality, edition of 2026). Cyber Essentials and VDA ISA 2027, which TISAX uses, have their official English text beside Grulla's guides.
-  - Qualified review is the main gap: 19 of 2,049 mappings name a reviewer. Spain had notified no NIS2 transposition measure on 2026-11-24 (#437). The DORA standards left out bind authorities and critical providers (`docs/specs/dora-technical-standards.md`).
+  - Qualified review is the main gap: 19 of 2,607 mappings name a reviewer (2026-12-28). Spain had notified no NIS2 transposition measure on 2026-11-24 (#437). The DORA standards left out bind authorities and critical providers (`docs/specs/dora-technical-standards.md`).
 - **ISO/IEC 27001:2022 and SOC 2:** clause and control identifiers with Grulla-authored guides
   only; no ISO or AICPA text is stored. In as drafts (#544, #545); qualified review pending.
 - **ISO 27001 to ENS crosswalk** for organizations that already hold ISO 27001: in as a candidate
   from CCN-STIC 825 (#553); qualified review pending.
-- **Regulatory watch** (#602): amendments of the Spanish acts behind a framework, with the
-  provisions and measures involved. EU acts are not watched. The first run against the live BOE API
-  is pending.
+- **Regulatory watch** (#602, #873): amendments of the Spanish and EU acts behind a framework, with the
+  provisions and measures involved. The first run against the live BOE API is pending.
 
 ## In parallel: the governance, risk and compliance tool
 

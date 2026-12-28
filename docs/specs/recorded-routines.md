@@ -94,7 +94,7 @@ control, so it shows wherever evidence is read.
   - **Database access:** the public endpoint reads the campaign through a named read policy,
     `training_token_read`, keyed on the token's SHA-256. It then enters the organization's
     context for a fifth reason, `training_link`, and writes under `tenant_isolation`. This is
-    ADR-012 amendment 4, proposed.
+    ADR-012 amendment 4, accepted.
 - [ ] **Read (members):** campaigns with their counts; a campaign with its acknowledgements.
 - [ ] **Close (admins):** writes an evidence statement on `ctl.people_awareness` with the count.
   A closed campaign takes no more acknowledgements.

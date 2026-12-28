@@ -39,7 +39,7 @@ attention today, it has to open each one. Management in a group of companies has
 The page made two requests per organization. A consultancy with hundreds of clients would make
 hundreds of requests to draw one table. One endpoint now returns the table.
 
-Owner decision, 2026-11-24 (ADR-012 amendment 10, proposed): the API walks the caller's
+Owner decision, 2026-11-24 (ADR-012 amendment 10, accepted): the API walks the caller's
 organizations one at a time, each in its own tenant context, and no query sees two of them.
 
 - [ ] `GET /api/v1/portfolio` returns one row per organization the caller belongs to: id, name,

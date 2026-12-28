@@ -1,6 +1,6 @@
 # Spec: joiners, leavers and access, read from the connected systems
 
-- Issues: opened at its turn. Part A, reading the accounts; part B, confirming what changed.
+- Issues: #835 (part A, reading the accounts) and #836 (part B, confirming what changed).
 - Requirement ids: MF-02, FR-04 (docs/prd.md)
 - Status: built, not deployed and never run against a real account. The owner decided on
   2026-12-25 what may be kept: name, email, whether the account is active, the date it was opened

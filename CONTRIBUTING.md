@@ -70,6 +70,9 @@ scanner/golden.sh atesta-scanner:ci
 tofu fmt -check -recursive infra
 ```
 
+The same job runs `tofu init -backend=false -input=false` and `tofu validate` in `infra/envs/dev`,
+`infra/envs/prod`, `infra/ovh` and `infra/ovh/identity`, and `tofu test` in the last two.
+
 The **security** job (dependency audits and semgrep) runs pinned tools through `uvx` with a
 7-day cooldown; read the exact commands in `ci.yml` rather than a copy here.
 
