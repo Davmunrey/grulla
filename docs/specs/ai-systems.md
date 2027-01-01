@@ -29,7 +29,8 @@ file somebody uploads.
 **The assessment (administrators)**
 - [x] It records the official categories the system falls under, or none; what it can cause to people; the
   measures; the decision (go ahead, or do not use it) with its reasons and date; and an optional next review.
-- [x] It is about the version the person read (409 otherwise). Assessments are never edited: a new one
+- [x] It is about the version the person read (409 otherwise). After that refusal the form shows the system as it is
+  now and any decision taken meanwhile, what was typed stays, and the next try is about the new version. Assessments are never edited: a new one
   replaces the last.
 - [x] The page shows the official text of each category, role and date. Grulla never proposes a category and
   never says that a system is high-risk or prohibited.

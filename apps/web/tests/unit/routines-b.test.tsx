@@ -3,7 +3,7 @@ import { cleanup, fireEvent, screen, waitFor, within } from "@testing-library/re
 import { afterEach, expect, it, vi } from "vitest";
 import { IncidentView } from "@/components/incident-view";
 import { IncidentsView } from "@/components/incidents-view";
-import { localInput } from "@/lib/today";
+import { addDays, isoToday, localInput } from "@/lib/today";
 import { useAttention } from "@/components/readiness";
 import { captureTrainingToken, TrainingConfirm } from "@/components/training-confirm";
 import { TrainingView } from "@/components/training-view";
@@ -51,20 +51,21 @@ it("explains a missing or closed training link", async () => {
 });
 
 it("shows a new training link once, for copying", async () => {
+  const closes = addDays(isoToday(), 30);
   const link = `https://app.example.com/training#token=${TOKEN}`;
   const requests = stubApi({
     [`GET ${base}/training-campaigns`]: [200, []],
     [`GET ${base}/training-guides`]: [200, []], [`GET ${base}/policies`]: [200, []],
     [`GET ${base}/training-people`]: [200, { people: [], limit: 25, by_email: false }],
-    [`POST ${base}/training-campaigns`]: [201, { id: "c1", title: "Phishing", material_url: "https://example.com/m", closes_on: "2026-12-31", created_at: "2026-11-23T10:00:00Z", closed_at: null, acknowledged: 0, guides: [], policies: [], addressed: false, teams: [], remind: "never", link }],
+    [`POST ${base}/training-campaigns`]: [201, { id: "c1", title: "Phishing", material_url: "https://example.com/m", closes_on: closes, created_at: "2026-11-23T10:00:00Z", closed_at: null, acknowledged: 0, guides: [], policies: [], addressed: false, teams: [], remind: "never", link }],
   });
   renderWithProviders(<TrainingView org={owner} />);
   fireEvent.click(await screen.findByRole("button", { name: "New training course" }));
   fireEvent.change(await screen.findByLabelText("Training name"), { target: { value: "Phishing" } });
   fireEvent.change(screen.getByLabelText("Link to your own material (https, optional)"), { target: { value: "https://example.com/m" } });
-  fireEvent.change(screen.getByLabelText("Closing date"), { target: { value: "2026-12-31" } });
+  fireEvent.change(screen.getByLabelText("Closing date"), { target: { value: closes } });
   fireEvent.click(screen.getByRole("button", { name: "Create the course" }));
-  expect(await posted(requests, "/training-campaigns")).toEqual({ title: "Phishing", material_url: "https://example.com/m", closes_on: "2026-12-31", guides: [], policy_ids: [], audience: "link", teams: [], remind: "never" });
+  expect(await posted(requests, "/training-campaigns")).toEqual({ title: "Phishing", material_url: "https://example.com/m", closes_on: closes, guides: [], policy_ids: [], audience: "link", teams: [], remind: "never" });
   expect(await screen.findByDisplayValue(link)).toBeTruthy();
   expect(screen.getByRole("button", { name: "Copy the link" })).toBeTruthy();
 });

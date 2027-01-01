@@ -32,6 +32,12 @@ export function useAiSystem(orgId: string, id: string) {
   return useQuery({ queryKey: ["ai-systems", orgId, id], retry: false, queryFn: () => unwrap(api.GET("/api/v1/orgs/{org_id}/ai-systems/{system_id}", one(orgId, id))) });
 }
 
+/** The system as last read, for a handler that runs once a refused save has read it again. */
+export function useLoadedAiSystem(orgId: string, id: string) {
+  const client = useQueryClient();
+  return () => client.getQueryData<AiSystemDetail>(["ai-systems", orgId, id]);
+}
+
 function useAiSystemMutation<I, O>(orgId: string, mutationFn: (input: I) => Promise<O>) {
   const client = useQueryClient();
   return useMutation({ mutationFn, onSettled: () => Promise.all(["ai-systems", "routines-due", "record-use", "evidence"].map((name) => client.invalidateQueries({ queryKey: [name, orgId] }))) });

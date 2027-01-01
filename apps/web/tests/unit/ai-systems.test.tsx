@@ -110,6 +110,27 @@ it("records an assessment only when the person marked a category or said that no
   await waitFor(() => expect(screen.queryByRole("button", { name: "Record the assessment" })).toBeNull());
 });
 
+it("keeps what the person wrote when somebody changed the system, and records it about the new version", async () => {
+  const changed = { ...detail, version_id: "v3", purpose: "Ranks and rejects applications", state: "stop", assessments: [{ ...assessment, version_id: "v3", outcome: "stop", reasoning: "It rejects people alone" }] };
+  const requests = stubApi({ [`GET ${base}/cv`]: [[200, detail], [200, changed]], [`GET ${api}/ai-rules`]: [200, rules], [`GET ${api}/suppliers`]: [200, suppliers],
+    [`POST ${base}/cv/assessments`]: [[409, { detail: { code: "compliance.ai_system_changed" } }], [201, changed]] });
+  renderWithProviders(<AiSystemView org={org("admin")} systemId="cv" />);
+  fireEvent.click(await screen.findByRole("button", { name: "Assess" }));
+  fireEvent.click(screen.getByLabelText("Employment"));
+  type("What it can cause to people", "It may reject someone"); type("Decision", "proceed"); type("Reasons", "A person decides");
+  const record = () => fireEvent.click(screen.getByRole("button", { name: "Record the assessment" }));
+  record();
+  expect(await screen.findByText(/Someone changed this system/)).toBeTruthy();
+  const now = within(screen.getByRole("region", { name: "The system as it is now" }));
+  expect(now.getByText("Ranks and rejects applications")).toBeTruthy();
+  expect(now.getByText("It rejects people alone")).toBeTruthy(); // a decision taken meanwhile is never replaced unseen
+  record();
+  await waitFor(() => expect(screen.queryByRole("button", { name: "Record the assessment" })).toBeNull());
+  const posts = await Promise.all(requests.filter((r) => r.method === "POST").map((r) => r.json()));
+  expect(posts.map((p) => p.version_id)).toEqual(["v2", "v3"]);
+  expect(posts[1]).toEqual({ ...posts[0], version_id: "v3" });
+});
+
 it("reads the decision, the earlier ones and what no longer holds", async () => {
   one({ state: "changed", assessments: [assessment, { ...assessment, id: "a0", outcome: "stop", categories: [], next_review_on: null }] });
   expect(await screen.findByText("Employment (Annex III, point 4)")).toBeTruthy();

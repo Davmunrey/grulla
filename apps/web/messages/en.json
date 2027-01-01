@@ -7721,6 +7721,8 @@
     "notAssessed": "Nobody has assessed it yet.",
     "notAssessedAdmin": "Nobody has assessed it yet. An administrator does it.",
     "changedSince": "The system has changed since this assessment. Assess it again.",
+    "now": "The system as it is now",
+    "decidedSince": "Decided while you were writing",
     "stillInUse": "It is recorded as still in use. Record the date it stopped being used, or decide again.",
     "earlier": "{count, plural, one {# earlier assessment} other {# earlier assessments}}",
     "outcome": "Decision",
