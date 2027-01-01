@@ -181,12 +181,13 @@ def test_an_indicator_read_from_the_self_assessment_needs_nobody(
         total = conn.scalar(
             text("SELECT count(*) FROM requirements WHERE framework_key = :k"), {"k": pack}
         )
-        conn.execute(  # as if it had been assessed five weeks ago
+        # As if it had been assessed two days before this month began: one month end since, any day.
+        conn.execute(
             text(
-                "UPDATE requirement_assessments SET recorded_at = now() - interval '35 days'"
+                "UPDATE requirement_assessments SET recorded_at = CAST(:then AS date)"
                 " WHERE organization_id = :o"
             ),
-            {"o": org},
+            {"o": org, "then": TODAY.replace(day=1) - timedelta(days=2)},
         )
     read = api.ok("GET", one)
     share = 1000 // total / 10

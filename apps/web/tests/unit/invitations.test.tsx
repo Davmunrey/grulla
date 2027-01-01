@@ -4,6 +4,7 @@ import { afterEach, expect, it, vi } from "vitest";
 import { AuthGate } from "@/components/auth-gate";
 import { InvitationsView } from "@/components/invitations-view";
 import type { Role } from "@/lib/permissions";
+import { addDays, isoToday } from "@/lib/today";
 import { renderWithProviders, stubApi } from "./render";
 
 vi.mock("@/lib/navigation", () => ({ goTo: vi.fn() }));
@@ -53,8 +54,9 @@ it("offers only roles up to the caller's own", async () => {
 });
 
 it("asks for the access end date only when inviting an external auditor", async () => {
+  const ends = addDays(isoToday(), 30);
   const requests = show("admin", {
-    [`POST ${PATH}`]: [201, { id: "i-3", email: "aud@example.com", role: "auditor", expires_at: "2026-11-20T10:00:00Z", access_expires_on: "2026-12-31", accept_link: "http://localhost:3000/invite#token=t" }],
+    [`POST ${PATH}`]: [201, { id: "i-3", email: "aud@example.com", role: "auditor", expires_at: "2026-11-20T10:00:00Z", access_expires_on: ends, accept_link: "http://localhost:3000/invite#token=t" }],
   });
   fireEvent.change(await screen.findByLabelText("Email"), { target: { value: "aud@example.com" } });
   expect(screen.queryByLabelText("Access until")).toBeNull();
@@ -62,10 +64,10 @@ it("asks for the access end date only when inviting an external auditor", async 
   const until = screen.getByLabelText("Access until") as HTMLInputElement;
   expect(until.required).toBe(true);
   expect(screen.getByText(/can only read and ask about measures/)).toBeTruthy();
-  fireEvent.change(until, { target: { value: "2026-12-31" } });
+  fireEvent.change(until, { target: { value: ends } });
   fireEvent.click(screen.getByRole("button", { name: "Invite" }));
   await screen.findByDisplayValue("http://localhost:3000/invite#token=t");
-  expect(await requests.find((r) => r.method === "POST")!.json()).toEqual({ email: "aud@example.com", role: "auditor", access_expires_on: "2026-12-31" });
+  expect(await requests.find((r) => r.method === "POST")!.json()).toEqual({ email: "aud@example.com", role: "auditor", access_expires_on: ends });
 });
 
 it("lists pending invitations and revokes after confirmation", async () => {
