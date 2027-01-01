@@ -2,11 +2,12 @@
 
 import { useFormatter, useTranslations } from "next-intl";
 import { type FormEvent, useId, useState } from "react";
-import { AI_GROUPS, AI_OUTCOMES, type AiAssessmentInput, type AiRules, type AiSystemDetail, useAiRules, useAiSystem, useAssessAiSystem, useChangeAiSystem } from "@/lib/api/ai-systems";
+import { AI_GROUPS, AI_OUTCOMES, type AiAssessmentInput, type AiRules, type AiSystemDetail, useAiRules, useAiSystem, useAssessAiSystem, useChangeAiSystem, useLoadedAiSystem } from "@/lib/api/ai-systems";
 import { type Membership, orgAiSystems, orgHome } from "@/lib/org";
 import { canReviewControls, isContributor } from "@/lib/permissions";
 import { addDays, isoToday } from "@/lib/today";
 import { announce } from "@atesta/ui/announcer";
+import { ApiError } from "@atesta/ui/api-error";
 import { ErrorMessage } from "@atesta/ui/error-message";
 import { useFormFocus } from "@atesta/ui/focus";
 import { LoadError, Loading, PageHeader, Panel } from "@atesta/ui/page-frame";
@@ -40,23 +41,28 @@ export function AiSystemView({ org, systemId }: { org: Membership; systemId: str
 
 function Profile({ orgId, system, rules, canEdit }: { orgId: string; system: AiSystemDetail; rules: AiRules; canEdit: boolean }) {
   const t = useTranslations("aiSystems");
-  const day = useDay();
-  const read = useRule();
-  const format = useFormatter();
   const change = useChangeAiSystem(orgId, system.id);
   const [editing, setEditing] = useState<AiSystemDetail | null>(null); // the version the form was opened on
   const scope = useFormFocus<HTMLDivElement>(editing !== null);
   const done = () => { change.reset(); setEditing(null); };
-  const roles = system.roles.map((k) => { const r = ruleOf(rules.roles, k); return r ? read(r).title : k; });
   return <div ref={scope}><Panel title={t("profile")} actions={canEdit && !editing ? <button type="button" className="dashboard-button" data-opens-form onClick={() => setEditing(system)}>{t("edit")}</button> : null}>
     {editing ? <AiSystemForm orgId={orgId} system={editing} rules={rules} pending={change.isPending} error={change.error} submitLabel={t("save")}
       onSubmit={(body) => change.mutate({ ...body, version_id: editing.version_id }, { onSuccess: () => { done(); announce(t("saved")); } })}
       cancel={<button type="button" className="dashboard-button" onClick={done}>{t("cancel")}</button>} />
-      : <RecordFacts facts={[[t("fields.purpose"), system.purpose], [t("use"), system.started_on && !system.ended_on ? t("since", { date: day(system.started_on) }) : t(`uses.${system.use}`)],
+      : <SystemFacts system={system} rules={rules} />}
+  </Panel></div>;
+}
+
+function SystemFacts({ system, rules }: { system: AiSystemDetail; rules: AiRules }) {
+  const t = useTranslations("aiSystems");
+  const day = useDay();
+  const read = useRule();
+  const format = useFormatter();
+  const roles = system.roles.map((k) => { const r = ruleOf(rules.roles, k); return r ? read(r).title : k; });
+  return <RecordFacts facts={[[t("fields.purpose"), system.purpose], [t("use"), system.started_on && !system.ended_on ? t("since", { date: day(system.started_on) }) : t(`uses.${system.use}`)],
         [t("fields.supplier"), system.supplier_name], [t("fields.model"), system.model], [t("fields.owner"), system.owner], [t("fields.people"), system.people], [t("fields.oversight"), system.oversight],
         [t("fields.data"), system.data], [t("fields.personal_data"), system.personal_data === null ? null : t(system.personal_data ? "personal.yes" : "personal.no")],
-        [t("fields.roles"), roles.length > 0 ? format.list(roles, { type: "conjunction" }) : null]]} />}
-  </Panel></div>;
+        [t("fields.roles"), roles.length > 0 ? format.list(roles, { type: "conjunction" }) : null]]} />;
 }
 
 /** The latest decision and the earlier ones. Grulla quotes the categories and proposes none. */
@@ -94,14 +100,21 @@ function AssessForm({ orgId, system, rules, onDone }: { orgId: string; system: A
   const read = useRule();
   const assess = useAssessAiSystem(orgId, system.id);
   const latest = system.assessments[0];
+  const loaded = useLoadedAiSystem(orgId, system.id);
+  const [current, setCurrent] = useState(system); // the version this assessment is about
+  const decidedSince = current.assessments[0]?.id === latest?.id ? undefined : current.assessments[0];
   const [chosen, setChosen] = useState<string[]>(latest?.categories ?? []);
   const [decided, setDecided] = useState(isoToday);
   function submit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const data = new FormData(e.currentTarget);
     const text = (name: string) => String(data.get(name) ?? "");
-    assess.mutate({ version_id: system.version_id, categories: chosen, effects: text("effects"), measures: text("measures"), outcome: text("outcome") as AiAssessmentInput["outcome"],
-      reasoning: text("reasoning"), decided_on: decided, next_review_on: text("next_review_on") || null }, { onSuccess: () => { onDone(); announce(t("assessed")); } });
+    assess.mutate({ version_id: current.version_id, categories: chosen, effects: text("effects"), measures: text("measures"), outcome: text("outcome") as AiAssessmentInput["outcome"],
+      reasoning: text("reasoning"), decided_on: decided, next_review_on: text("next_review_on") || null }, { onSuccess: () => { onDone(); announce(t("assessed")); }, onError: follow });
+  }
+  /** Somebody changed the system meanwhile: what is typed stays, and the next try is about the new version, shown by the refusal. */
+  function follow(error: unknown) {
+    if (error instanceof ApiError && error.code === "compliance.ai_system_changed") setCurrent(loaded() ?? current);
   }
   return <form onSubmit={submit} className="routine-form">
     {AI_GROUPS.map((group) => <fieldset key={group} className="form-group"><legend>{t(`groups.${group}`)}</legend>
@@ -121,6 +134,9 @@ function AssessForm({ orgId, system, rules, onDone }: { orgId: string; system: A
     <span><label htmlFor={`${id}-on`}>{t("decidedOn")}</label><input id={`${id}-on`} type="date" required max={isoToday()} value={decided} onChange={(e) => setDecided(e.target.value)} /></span>
     <span><label htmlFor={`${id}-next`}>{t("nextReviewOptional")}</label><input id={`${id}-next`} name="next_review_on" type="date" min={addDays(decided || isoToday(), 1)} /></span>
     <span className="routine-form-wide"><label htmlFor={`${id}-why`}>{t("reasons")}</label><textarea id={`${id}-why`} name="reasoning" rows={3} required maxLength={2000} /></span>
+    {current !== system ? <section className="routine-form-wide grid gap-3" aria-labelledby={`${id}-now`}><h3 className="font-semibold" id={`${id}-now`}>{t("now")}</h3>
+      <SystemFacts system={current} rules={rules} />
+      {decidedSince ? <><h3 className="mt-3 font-semibold">{t("decidedSince")}</h3><Decision assessment={decidedSince} rules={rules} /></> : null}</section> : null}
     <div className="form-actions"><button type="submit" className="button-primary" disabled={assess.isPending}>{t("record")}</button><button type="button" className="dashboard-button" onClick={onDone}>{t("cancel")}</button></div>
     {assess.isError ? <ErrorMessage error={assess.error} /> : null}
   </form>;
